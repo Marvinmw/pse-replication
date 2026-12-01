@@ -1,0 +1,72 @@
+{
+ "source": "analysis record softexec_value_v2.json (temperature-scaling part, A2b), computed from completion-level log-probabilities of 8 models",
+ "source_sha256": "51da1c7120e6713405a2e8f8f45c5e22450d415c3cc2f3d95a50ff5562ca3b40",
+ "models": {
+  "qwen2_5_coder_7b": {
+   "display": "Qwen2.5-Coder-7b",
+   "temperature": 5.079264772076981,
+   "ece_before": 0.2831376351766138,
+   "ece_after": 0.022814784213254315,
+   "auc_after_temperature": 0.44976466042220525
+  },
+  "deepseek_coder_6_7b": {
+   "display": "DS-Coder-6.7b",
+   "temperature": 3.5398065203796185,
+   "ece_before": 0.2393594482378142,
+   "ece_after": 0.010219569561316408,
+   "auc_after_temperature": 0.5496967467296738
+  },
+  "codellama7b": {
+   "display": "CodeLlama-7b",
+   "temperature": 19.9999241745872,
+   "ece_before": 0.591774239113265,
+   "ece_after": 0.2128758219421647,
+   "auc_after_temperature": 0.5814005873284771
+  },
+  "codellama13b": {
+   "display": "CodeLlama-13b",
+   "temperature": 19.999887625160937,
+   "ece_before": 0.6086446731243498,
+   "ece_after": 0.2074466967195979,
+   "auc_after_temperature": 0.5421168364393609
+  },
+  "llama3_1_8b": {
+   "display": "LLama3.1-8b",
+   "temperature": 7.441540907722971,
+   "ece_before": 0.31843936114942506,
+   "ece_after": 0.0740672053298474,
+   "auc_after_temperature": 0.555033951222219
+  },
+  "codellama_34b": {
+   "display": "CodeLlama-34b",
+   "temperature": 19.99992253656539,
+   "ece_before": 0.46009645956948664,
+   "ece_after": 0.09930929832798017,
+   "auc_after_temperature": 0.5743083510366109
+  },
+  "deepseek_coder_33b": {
+   "display": "DS-Coder-33b",
+   "temperature": 4.725296546188353,
+   "ece_before": 0.2892569969373047,
+   "ece_after": 0.005320054496891915,
+   "auc_after_temperature": 0.5361906097594701
+  },
+  "deepseek_coder_v2_lite": {
+   "display": "DS-Coder-V2-Lite",
+   "temperature": 4.057028779128838,
+   "ece_before": 0.27387520101875285,
+   "ece_after": 0.005775151499368249,
+   "auc_after_temperature": 0.5449826518488242
+  }
+ },
+ "summary": {
+  "ece_mean_before": 0.3830730017908765,
+  "ece_mean_after": 0.07972857276130263,
+  "temperature_range": [
+   3.5398065203796185,
+   19.9999241745872
+  ],
+  "kendall": 0.9999999999999998,
+  "spearman_vs_paper": 1.0
+ }
+}

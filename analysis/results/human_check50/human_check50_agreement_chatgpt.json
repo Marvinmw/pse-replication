@@ -1,0 +1,19 @@
+{
+  "n_items": 50,
+  "A_YES": 2,
+  "A_NO": 48,
+  "B_YES": 1,
+  "B_NO": 49,
+  "agreement_count": 49,
+  "agreement_rate": 0.98,
+  "chance_agreement": 0.9416,
+  "cohen_kappa": 0.6575342465753422,
+  "confusion_A_rows_B_columns": {
+    "A_NO_B_NO": 48,
+    "A_NO_B_YES": 0,
+    "A_YES_B_NO": 1,
+    "A_YES_B_YES": 1
+  },
+  "note": "B 是 AI 标注，并且本次是讨论后的修订版；结果不属于盲法的人-人一致性，不应被报告为独立标注者一致性。",
+  "rubric_interpretation": "On originally valid inputs, behavior-equivalent descriptions count as NO; omitted examples or constraints alone do not force YES."
+}

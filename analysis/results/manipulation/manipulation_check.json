@@ -1,0 +1,136 @@
+{
+  "n_prompts": 164,
+  "n_variants": 14750,
+  "M1_dose": {
+    "归一化编辑距离": {
+      "means": [
+        0.44527876044603015,
+        0.524587383696868,
+        0.5537591563347192
+      ],
+      "JT_z": 17.996254466788436,
+      "JT_p": 0.0,
+      "monotonic": true,
+      "n_per_group": 1500
+    },
+    "词集 Jaccard 距离": {
+      "means": [
+        0.6572299716337417,
+        0.6889083934315543,
+        0.7147735813496647
+      ],
+      "JT_z": 14.534583402576061,
+      "JT_p": 0.0,
+      "monotonic": true,
+      "n_per_group": 1500
+    },
+    "长度比绝对偏离": {
+      "means": [
+        0.2582159259075945,
+        0.3550995992028226,
+        0.3957519849186054
+      ],
+      "JT_z": 11.537740677273693,
+      "JT_p": 0.0,
+      "monotonic": true,
+      "n_per_group": 1500
+    }
+  },
+  "M2_emotion": {
+    "separability": {
+      "cv_accuracy_mean": 0.3489909286668686,
+      "cv_accuracy_std": 0.02132747073339056,
+      "chance": 0.125,
+      "majority_class": 0.11593782865069599,
+      "n": 6000
+    },
+    "valence_binary": {
+      "cv_accuracy_mean": 0.6733292366105328,
+      "cv_accuracy_std": 0.020937291763933358,
+      "positive_labels": [
+        "excited",
+        "confident",
+        "focused",
+        "calm"
+      ],
+      "negative_labels": [
+        "tired",
+        "anxious",
+        "stressed",
+        "frustrated"
+      ],
+      "chance": 0.5,
+      "n": 6000
+    },
+    "valence_direction": {
+      "spearman_rho": 0.7619047619047621,
+      "p": 0.028004939153071815,
+      "expected": [
+        -0.6,
+        0.5,
+        0.7,
+        0.8,
+        0.3,
+        -0.8,
+        -0.7,
+        -0.3
+      ],
+      "observed": [
+        0.43843633182050595,
+        0.5205418941689735,
+        0.5434344700457526,
+        0.5572668552335298,
+        0.5304576512842102,
+        0.4420494538934265,
+        0.44435043470855273,
+        0.3718656510817888
+      ],
+      "out_of_fold": true,
+      "grouping": "by base prompt (GroupKFold)",
+      "note": "概率为按题分组的折外预测;此前版本在训练集上取 predict_proba,属样本内统计。",
+      "circumplex": {
+        "excited": [
+          0.8,
+          0.9
+        ],
+        "confident": [
+          0.7,
+          0.4
+        ],
+        "focused": [
+          0.3,
+          0.5
+        ],
+        "calm": [
+          0.5,
+          -0.6
+        ],
+        "tired": [
+          -0.3,
+          -0.8
+        ],
+        "anxious": [
+          -0.6,
+          0.7
+        ],
+        "stressed": [
+          -0.7,
+          0.8
+        ],
+        "frustrated": [
+          -0.8,
+          0.6
+        ]
+      }
+    }
+  },
+  "M3_personality": {
+    "separability": {
+      "cv_accuracy_mean": 0.6190884264870455,
+      "cv_accuracy_std": 0.01754356553162328,
+      "chance": 0.16666666666666666,
+      "majority_class": 0.16717991689421727,
+      "n": 6000
+    }
+  }
+}

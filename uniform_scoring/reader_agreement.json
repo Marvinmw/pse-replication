@@ -1,0 +1,74 @@
+{
+  "n_items": 50,
+  "seed": 20261022,
+  "yes_counts": {
+    "author": 2,
+    "chatgpt": 1,
+    "claude": 7,
+    "audit_gpt-4.1-mini": 13,
+    "audit_deepseek-chat": 11
+  },
+  "pairwise": {
+    "author|chatgpt": {
+      "agreement": 0.98,
+      "ac1": 0.98,
+      "kappa": 0.66,
+      "both_yes": 1
+    },
+    "author|claude": {
+      "agreement": 0.86,
+      "ac1": 0.83,
+      "kappa": 0.17,
+      "both_yes": 1
+    },
+    "author|audit_gpt-4.1-mini": {
+      "agreement": 0.74,
+      "ac1": 0.65,
+      "kappa": 0.07,
+      "both_yes": 1
+    },
+    "author|audit_deepseek-chat": {
+      "agreement": 0.78,
+      "ac1": 0.72,
+      "kappa": 0.09,
+      "both_yes": 1
+    },
+    "chatgpt|claude": {
+      "agreement": 0.88,
+      "ac1": 0.86,
+      "kappa": 0.22,
+      "both_yes": 1
+    },
+    "chatgpt|audit_gpt-4.1-mini": {
+      "agreement": 0.76,
+      "ac1": 0.68,
+      "kappa": 0.11,
+      "both_yes": 1
+    },
+    "chatgpt|audit_deepseek-chat": {
+      "agreement": 0.8,
+      "ac1": 0.75,
+      "kappa": 0.13,
+      "both_yes": 1
+    },
+    "claude|audit_gpt-4.1-mini": {
+      "agreement": 0.68,
+      "ac1": 0.53,
+      "kappa": 0.02,
+      "both_yes": 2
+    },
+    "claude|audit_deepseek-chat": {
+      "agreement": 0.68,
+      "ac1": 0.55,
+      "kappa": -0.07,
+      "both_yes": 1
+    },
+    "audit_gpt-4.1-mini|audit_deepseek-chat": {
+      "agreement": 0.92,
+      "ac1": 0.87,
+      "kappa": 0.78,
+      "both_yes": 10
+    }
+  },
+  "blind_readers_unanimous": 43
+}

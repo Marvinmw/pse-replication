@@ -1,0 +1,490 @@
+{
+  "n_models": 22,
+  "note": "worst_variant 越大越稳;两个 std 越小越稳,算 Kendall 时取负号统一方向。旧的 14 模型 Q3 对照已作废,本文件取代它。",
+  "definitions": {
+    "worst_variant": "每题取全部变体中最低的 16-采样通过率,再对题取均值(Cao 式)",
+    "within_level_std": "每级算逐题通过率的标准差,再对三级取均值。这是题间离散(难度分布),不是同一题跨改写的方差",
+    "across_variant_std": "每题每级算其 ~30 个变体通过率的标准差,再对题与级取均值。即同一题跨改写的离散度",
+    "across_level_std": "三个级别均通过率的标准差"
+  },
+  "models": {
+    "codeqwen1_5_7b": {
+      "worst_variant": 0.14519817073170732,
+      "within_level_std": 0.28566108893388775,
+      "across_variant_std": 0.19920959460655255,
+      "across_level_std": 0.01186391175810518,
+      "level_mean_pass": [
+        0.7887295871881133,
+        0.7624281609195404,
+        0.7648755081300813
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5484135255921809,
+      "display": "CodeQwen1.5-7b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/codeqwen_fixedtok_pseplus.json"
+    },
+    "devstral_small": {
+      "worst_variant": 0.0022865853658536584,
+      "within_level_std": 0.248727385752708,
+      "across_variant_std": 0.18436181640476318,
+      "across_level_std": 0.022597527840711153,
+      "level_mean_pass": [
+        0.156534759351596,
+        0.19675716638631904,
+        0.20957825203252034
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.32874096395095453,
+      "display": "Devstral-Small",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/devstral_small_2507_pseplus.json"
+    },
+    "granite_20b": {
+      "worst_variant": 0.03048780487804878,
+      "within_level_std": 0.35974244976994013,
+      "across_variant_std": 0.1822416088590358,
+      "across_level_std": 0.008337577149384953,
+      "level_mean_pass": [
+        0.4072741449397253,
+        0.39172361227922625,
+        0.3880335365853658
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.518386989598252,
+      "display": "Granite-20b-Code",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/granite_20b_chat_pseplus.json"
+    },
+    "granite_34b": {
+      "worst_variant": 0.0,
+      "within_level_std": 0.048329268920465386,
+      "across_variant_std": 0.007208223983205427,
+      "across_level_std": 0.0005996449287419581,
+      "level_mean_pass": [
+        0.005144817073170732,
+        0.006377032520325203,
+        0.005068597560975609
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.26812736129650383,
+      "display": "Granite-34b-Code",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/granite_34b_chat_pseplus.json"
+    },
+    "granite_3b": {
+      "worst_variant": 0.01638719512195122,
+      "within_level_std": 0.29874353543115,
+      "across_variant_std": 0.13111979410551855,
+      "across_level_std": 0.008928842965411785,
+      "level_mean_pass": [
+        0.23214342034122312,
+        0.2431783536585366,
+        0.25401422764227644
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5160801511138742,
+      "display": "Granite-3b-Code",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/granite_3b_chat_pseplus.json"
+    },
+    "granite_8b": {
+      "worst_variant": 0.1013719512195122,
+      "within_level_std": 0.3955967372765603,
+      "across_variant_std": 0.14915509851684208,
+      "across_level_std": 0.001761481788999688,
+      "level_mean_pass": [
+        0.39041167297448837,
+        0.3947167612839922,
+        0.3923145325203252
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5393542181159605,
+      "display": "Granite-8b-Code",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/granite_8b_chat_pseplus.json"
+    },
+    "opencoder_1_5b": {
+      "worst_variant": 0.11356707317073171,
+      "within_level_std": 0.36997138965688176,
+      "across_variant_std": 0.20288105257903322,
+      "across_level_std": 0.012164024123657934,
+      "level_mean_pass": [
+        0.5899821090652408,
+        0.5655343250630782,
+        0.5630081300813009
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5266174502180424,
+      "display": "OpenCoder-1.5b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/opencoder_1_5b_pseplus.json"
+    },
+    "opencoder_8b": {
+      "worst_variant": 0.13071646341463414,
+      "within_level_std": 0.33185121187107863,
+      "across_variant_std": 0.20267260754604782,
+      "across_level_std": 0.008852474830735153,
+      "level_mean_pass": [
+        0.695514813368577,
+        0.6763390979814969,
+        0.6771595528455285
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5387863230165569,
+      "display": "OpenCoder-8b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/opencoder_8b_pseplus.json"
+    },
+    "qwen2_5_coder_0_5b": {
+      "worst_variant": 0.03086890243902439,
+      "within_level_std": 0.34974676293161955,
+      "across_variant_std": 0.21668099188439804,
+      "across_level_std": 0.002472901588257944,
+      "level_mean_pass": [
+        0.42432466258160123,
+        0.4183132709559855,
+        0.42196392276422756
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5122465922028396,
+      "display": "Qwen2.5-Coder-0.5b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/qwen2_5_coder_0_5b_pseplus.json"
+    },
+    "qwen2_5_coder_14b": {
+      "worst_variant": 0.0,
+      "within_level_std": 0.2587904990299246,
+      "across_variant_std": 0.34177982666993606,
+      "across_level_std": 0.00354791741460485,
+      "level_mean_pass": [
+        0.5916420110937562,
+        0.5906582912811886,
+        0.5986280487804878
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.4262555677874216,
+      "display": "Qwen2.5-Coder-14b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/qwen2_5_coder_14b_pseplus.json"
+    },
+    "qwen2_5_coder_32b": {
+      "worst_variant": 0.07393292682926829,
+      "within_level_std": 0.21516196773732868,
+      "across_variant_std": 0.22230468347737434,
+      "across_level_std": 0.014179370243399617,
+      "level_mean_pass": [
+        0.8488222583503546,
+        0.8154432120829828,
+        0.8238185975609755
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5371787360467457,
+      "display": "Qwen2.5-Coder-32b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/qwen2_5_coder_32b_pseplus.json"
+    },
+    "starcoder2_15b": {
+      "worst_variant": 0.0,
+      "within_level_std": 0.013036393317515561,
+      "across_variant_std": 0.00537120636945028,
+      "across_level_std": 0.002044579107839833,
+      "level_mean_pass": [
+        0.0,
+        0.004890752032520325,
+        0.0015116869918699186
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.24313128702350909,
+      "display": "StarCoder2-15b-Inst",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/starcoder2_15b_chat_pseplus.json"
+    },
+    "yi_coder_1_5b": {
+      "worst_variant": 0.13033536585365854,
+      "within_level_std": 0.3566309281963944,
+      "across_variant_std": 0.2177659722674399,
+      "across_level_std": 0.006864678801784291,
+      "level_mean_pass": [
+        0.5448932926829269,
+        0.530538617886179,
+        0.5301321138211382
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5082280264248029,
+      "display": "Yi-Coder-1.5b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/yi_coder_1_5b_pseplus.json"
+    },
+    "yi_coder_9b": {
+      "worst_variant": 0.14367378048780488,
+      "within_level_std": 0.3393027731870022,
+      "across_variant_std": 0.2159347496775452,
+      "across_level_std": 0.0023362824857930562,
+      "level_mean_pass": [
+        0.6729171047098401,
+        0.667405207457247,
+        0.6714939024390243
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5305333311500479,
+      "display": "Yi-Coder-9b",
+      "source": "test_results/tosem_r1_small/evaluation_pseplus/yi_coder_9b_pseplus.json"
+    },
+    "codellama13b": {
+      "worst_variant": 0.041539634146341466,
+      "within_level_std": 0.35088966697771745,
+      "across_variant_std": 0.15326472595292193,
+      "across_level_std": 0.0021785011965557897,
+      "level_mean_pass": [
+        0.3352696406043494,
+        0.3299744182786655,
+        0.3320503048780488
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5186448718820234,
+      "display": "CodeLlama-13b",
+      "source": "test_results/evaluation/codellama13b/CodeLlama_13b_hf_results_summary.json"
+    },
+    "codellama7b": {
+      "worst_variant": 0.06516768292682927,
+      "within_level_std": 0.3680426909799254,
+      "across_variant_std": 0.15659042865410222,
+      "across_level_std": 0.0025827599148812654,
+      "level_mean_pass": [
+        0.32192834740077697,
+        0.31587818895430336,
+        0.3173018292682927
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5685782348815447,
+      "display": "CodeLlama-7b",
+      "source": "test_results/evaluation/codellama7b/CodeLlama_7b_Instruct_hf_results_summary.json"
+    },
+    "codellama_34b": {
+      "worst_variant": 0.09832317073170732,
+      "within_level_std": 0.3808482476418194,
+      "across_variant_std": 0.1830440812459982,
+      "across_level_std": 0.0027914002892474553,
+      "level_mean_pass": [
+        0.42974356952621245,
+        0.4309871740958789,
+        0.4245426829268293
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5522551982556853,
+      "display": "CodeLlama-34b",
+      "source": "test_results/evaluation/codellama_34b/CodeLlama_34b_Instruct_hf_results_summary.json"
+    },
+    "deepseek_coder_33b": {
+      "worst_variant": 0.13071646341463414,
+      "within_level_std": 0.3481466861140861,
+      "across_variant_std": 0.21343688696554478,
+      "across_level_std": 0.009050963218624631,
+      "level_mean_pass": [
+        0.6475106006447996,
+        0.628753591954023,
+        0.6278963414634146
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5260356417188115,
+      "display": "DS-Coder-33b",
+      "source": "test_results/evaluation/deepseek_coder_33b/deepseek_coder_33b_instruct_results_summary.json"
+    },
+    "deepseek_coder_6_7b": {
+      "worst_variant": 0.1642530487804878,
+      "within_level_std": 0.3353417298854831,
+      "across_variant_std": 0.21637571758835228,
+      "across_level_std": 0.01012826440581475,
+      "level_mean_pass": [
+        0.6814427389963555,
+        0.6586014157555369,
+        0.6616361788617886
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5246538053257442,
+      "display": "DS-Coder-6.7b",
+      "source": "test_results/evaluation/deepseek_coder_6_7b/deepseek_coder_6.7b_instruct_results_summary.json"
+    },
+    "deepseek_coder_v2_lite": {
+      "worst_variant": 0.15129573170731708,
+      "within_level_std": 0.3388601647272489,
+      "across_variant_std": 0.22356317863336292,
+      "across_level_std": 0.009640154382711683,
+      "level_mean_pass": [
+        0.6894081160639194,
+        0.667548447574993,
+        0.6707444105691057
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.53785823701298,
+      "display": "DS-Coder-V2-Lite",
+      "source": "test_results/evaluation/deepseek_coder_v2_lite/deepseek_coder_v2_lite_instruct_results_summary.json"
+    },
+    "llama3_1_8b": {
+      "worst_variant": 0.11432926829268293,
+      "within_level_std": 0.3603256875943978,
+      "across_variant_std": 0.19659076306680706,
+      "across_level_std": 0.004939567628810307,
+      "level_mean_pass": [
+        0.6156265644399055,
+        0.6037623528174938,
+        0.6117505081300812
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.5411111395944884,
+      "display": "LLama3.1-8b",
+      "source": "test_results/evaluation/llama3_1_8b/Llama_3.1_8B_Instruct_results_summary.json"
+    },
+    "qwen2_5_coder_7b": {
+      "worst_variant": 0.011432926829268292,
+      "within_level_std": 0.28450382748570563,
+      "across_variant_std": 0.3047422542668908,
+      "across_level_std": 0.03436792128607058,
+      "level_mean_pass": [
+        0.5390834009171372,
+        0.5919356251752173,
+        0.6222560975609757
+      ],
+      "n_prompts": 164,
+      "mean_variants_per_prompt_level": 29.979674796747968,
+      "auc_e": 0.41378830210945033,
+      "display": "Qwen2.5-Coder-7b",
+      "source": "test_results/evaluation/qwen2_5_coder_7b/Qwen2.5_Coder_7B_Instruct_results_summary.json"
+    }
+  },
+  "baselines": {
+    "worst_variant": {
+      "spearman_rho_vs_auce": 0.6570546570758478,
+      "spearman_p": 0.0008930496518598722,
+      "kendall_tau_rank_vs_auce": 0.47600068685814856,
+      "kendall_p": 0.002074927644867432,
+      "orientation": "higher is more stable",
+      "values": {
+        "codellama13b": 0.041539634146341466,
+        "codellama7b": 0.06516768292682927,
+        "codellama_34b": 0.09832317073170732,
+        "codeqwen1_5_7b": 0.14519817073170732,
+        "deepseek_coder_33b": 0.13071646341463414,
+        "deepseek_coder_6_7b": 0.1642530487804878,
+        "deepseek_coder_v2_lite": 0.15129573170731708,
+        "devstral_small": 0.0022865853658536584,
+        "granite_20b": 0.03048780487804878,
+        "granite_34b": 0.0,
+        "granite_3b": 0.01638719512195122,
+        "granite_8b": 0.1013719512195122,
+        "llama3_1_8b": 0.11432926829268293,
+        "opencoder_1_5b": 0.11356707317073171,
+        "opencoder_8b": 0.13071646341463414,
+        "qwen2_5_coder_0_5b": 0.03086890243902439,
+        "qwen2_5_coder_14b": 0.0,
+        "qwen2_5_coder_32b": 0.07393292682926829,
+        "qwen2_5_coder_7b": 0.011432926829268292,
+        "starcoder2_15b": 0.0,
+        "yi_coder_1_5b": 0.13033536585365854,
+        "yi_coder_9b": 0.14367378048780488
+      }
+    },
+    "across_variant_std": {
+      "spearman_rho_vs_auce": -0.006211180124223602,
+      "spearman_p": 0.9781147004348607,
+      "kendall_tau_rank_vs_auce": 0.047619047619047616,
+      "kendall_p": 0.7805448221723992,
+      "orientation": "lower is more stable",
+      "values": {
+        "codellama13b": 0.15326472595292193,
+        "codellama7b": 0.15659042865410222,
+        "codellama_34b": 0.1830440812459982,
+        "codeqwen1_5_7b": 0.19920959460655255,
+        "deepseek_coder_33b": 0.21343688696554478,
+        "deepseek_coder_6_7b": 0.21637571758835228,
+        "deepseek_coder_v2_lite": 0.22356317863336292,
+        "devstral_small": 0.18436181640476318,
+        "granite_20b": 0.1822416088590358,
+        "granite_34b": 0.007208223983205427,
+        "granite_3b": 0.13111979410551855,
+        "granite_8b": 0.14915509851684208,
+        "llama3_1_8b": 0.19659076306680706,
+        "opencoder_1_5b": 0.20288105257903322,
+        "opencoder_8b": 0.20267260754604782,
+        "qwen2_5_coder_0_5b": 0.21668099188439804,
+        "qwen2_5_coder_14b": 0.34177982666993606,
+        "qwen2_5_coder_32b": 0.22230468347737434,
+        "qwen2_5_coder_7b": 0.3047422542668908,
+        "starcoder2_15b": 0.00537120636945028,
+        "yi_coder_1_5b": 0.2177659722674399,
+        "yi_coder_9b": 0.2159347496775452
+      }
+    },
+    "within_level_std": {
+      "spearman_rho_vs_auce": 0.5900621118012424,
+      "spearman_p": 0.0038444041264623393,
+      "kendall_tau_rank_vs_auce": -0.41991341991341985,
+      "kendall_p": 0.00575927662516516,
+      "orientation": "lower is more stable",
+      "values": {
+        "codellama13b": 0.35088966697771745,
+        "codellama7b": 0.3680426909799254,
+        "codellama_34b": 0.3808482476418194,
+        "codeqwen1_5_7b": 0.28566108893388775,
+        "deepseek_coder_33b": 0.3481466861140861,
+        "deepseek_coder_6_7b": 0.3353417298854831,
+        "deepseek_coder_v2_lite": 0.3388601647272489,
+        "devstral_small": 0.248727385752708,
+        "granite_20b": 0.35974244976994013,
+        "granite_34b": 0.048329268920465386,
+        "granite_3b": 0.29874353543115,
+        "granite_8b": 0.3955967372765603,
+        "llama3_1_8b": 0.3603256875943978,
+        "opencoder_1_5b": 0.36997138965688176,
+        "opencoder_8b": 0.33185121187107863,
+        "qwen2_5_coder_0_5b": 0.34974676293161955,
+        "qwen2_5_coder_14b": 0.2587904990299246,
+        "qwen2_5_coder_32b": 0.21516196773732868,
+        "qwen2_5_coder_7b": 0.28450382748570563,
+        "starcoder2_15b": 0.013036393317515561,
+        "yi_coder_1_5b": 0.3566309281963944,
+        "yi_coder_9b": 0.3393027731870022
+      }
+    },
+    "across_level_std": {
+      "spearman_rho_vs_auce": 0.032185206098249576,
+      "spearman_p": 0.8869328238311865,
+      "kendall_tau_rank_vs_auce": -0.021645021645021644,
+      "kendall_p": 0.9112884689584274,
+      "orientation": "lower is more stable",
+      "values": {
+        "codellama13b": 0.0021785011965557897,
+        "codellama7b": 0.0025827599148812654,
+        "codellama_34b": 0.0027914002892474553,
+        "codeqwen1_5_7b": 0.01186391175810518,
+        "deepseek_coder_33b": 0.009050963218624631,
+        "deepseek_coder_6_7b": 0.01012826440581475,
+        "deepseek_coder_v2_lite": 0.009640154382711683,
+        "devstral_small": 0.022597527840711153,
+        "granite_20b": 0.008337577149384953,
+        "granite_34b": 0.0005996449287419581,
+        "granite_3b": 0.008928842965411785,
+        "granite_8b": 0.001761481788999688,
+        "llama3_1_8b": 0.004939567628810307,
+        "opencoder_1_5b": 0.012164024123657934,
+        "opencoder_8b": 0.008852474830735153,
+        "qwen2_5_coder_0_5b": 0.002472901588257944,
+        "qwen2_5_coder_14b": 0.00354791741460485,
+        "qwen2_5_coder_32b": 0.014179370243399617,
+        "qwen2_5_coder_7b": 0.03436792128607058,
+        "starcoder2_15b": 0.002044579107839833,
+        "yi_coder_1_5b": 0.006864678801784291,
+        "yi_coder_9b": 0.0023362824857930562
+      }
+    }
+  }
+}

@@ -1,0 +1,1851 @@
+{
+ "source": "evaluation summary of Codestral-22B-v0.1 on the HumanEval variant set (not part of the 23-model study)",
+ "source_sha256": "4ccb345d439aff5648ac31a60e52d3756b49229821bc1b7a02a0bad7a7d87c05",
+ "experiment_info": {
+  "total_prompts": 164,
+  "total_code_executions": 238144,
+  "successful_executions": 154409,
+  "overall_success_rate": 0.6483850107497985,
+  "extraction_method": "bigcode",
+  "timeout_seconds": 300
+ },
+ "global_metrics": {
+  "pass_at_1": 0.06867283950617284,
+  "pass_at_3": 0.12505511463844798,
+  "pass_at_5": 0.15693822638267083
+ },
+ "per_distance_statistics": {
+  "0.0": {
+   "mean_pass_rate": 0.06783536585365854,
+   "std_pass_rate": 0.17950463773610023,
+   "min_pass_rate": 0.0,
+   "max_pass_rate": 0.9375,
+   "prompts_count": 164
+  },
+  "0.1": {
+   "mean_pass_rate": 0.6677185813349731,
+   "std_pass_rate": 0.33099820844419686,
+   "min_pass_rate": 0.0,
+   "max_pass_rate": 1.0,
+   "prompts_count": 164
+  },
+  "0.2": {
+   "mean_pass_rate": 0.6471559761277897,
+   "std_pass_rate": 0.313333035001244,
+   "min_pass_rate": 0.0,
+   "max_pass_rate": 1.0,
+   "prompts_count": 164
+  },
+  "0.3": {
+   "mean_pass_rate": 0.648875056458898,
+   "std_pass_rate": 0.3119906663941018,
+   "min_pass_rate": 0.0,
+   "max_pass_rate": 0.9979166666666667,
+   "prompts_count": 164
+  }
+ },
+ "per_prompt": [
+  {
+   "prompt_index": 0,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9979166666666667,
+    "0.2": 0.9895833333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 1,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.39791666666666664,
+    "0.3": 0.2604166666666667,
+    "0.2": 0.3229166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 2,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9604166666666667,
+    "0.2": 0.8583333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 3,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6666666666666666,
+    "0.3": 0.6645833333333333,
+    "0.2": 0.8145833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 4,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9958333333333333,
+    "0.2": 0.925
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 5,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.7645833333333333,
+    "0.3": 0.9,
+    "0.2": 0.8875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 6,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8083333333333333,
+    "0.3": 0.7145833333333333,
+    "0.2": 0.7645833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 7,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8,
+    "0.3": 0.8979166666666667,
+    "0.2": 0.8541666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 8,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9791666666666666,
+    "0.2": 0.9854166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 9,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9395833333333333,
+    "0.3": 0.9645833333333333,
+    "0.2": 0.9541666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 10,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7645833333333333,
+    "0.3": 0.6270833333333333,
+    "0.2": 0.7104166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 11,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9416666666666667,
+    "0.3": 0.99375,
+    "0.2": 0.9791666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 12,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8270833333333333,
+    "0.3": 0.9375,
+    "0.2": 0.8270833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 13,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9958333333333333,
+    "0.2": 1.0
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 14,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9979166666666667,
+    "0.3": 0.9666666666666667,
+    "0.2": 0.9354166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 15,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9955357142857143,
+    "0.3": 0.83125,
+    "0.2": 0.9676724137931034
+   },
+   "total_codes": 1408,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 16,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9895833333333334,
+    "0.3": 0.9333333333333333,
+    "0.2": 0.78125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 17,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.69375,
+    "0.3": 0.54375,
+    "0.2": 0.71875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 18,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9166666666666666,
+    "0.3": 0.9625,
+    "0.2": 0.8375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 19,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.8770833333333333,
+    "0.3": 0.8541666666666666,
+    "0.2": 0.9333333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 20,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9916666666666667,
+    "0.2": 0.9916666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 21,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6645833333333333,
+    "0.3": 0.8875,
+    "0.2": 0.7604166666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 22,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9708333333333333,
+    "0.2": 0.9916666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 23,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9979166666666667,
+    "0.3": 0.9666666666666667,
+    "0.2": 0.9958333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 24,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9666666666666667,
+    "0.3": 0.88125,
+    "0.2": 0.7854166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 25,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9833333333333333,
+    "0.3": 0.9604166666666667,
+    "0.2": 0.9854166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 26,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.0020833333333333333,
+    "0.3": 0.0020833333333333333,
+    "0.2": 0.025
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 27,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.9910714285714286,
+    "0.3": 0.9895833333333334,
+    "0.2": 0.98125
+   },
+   "total_codes": 1424,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 28,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9333333333333333,
+    "0.3": 0.9416666666666667,
+    "0.2": 0.7875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 29,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.93125,
+    "0.3": 0.7,
+    "0.2": 0.89375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 30,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9270833333333334,
+    "0.3": 0.95,
+    "0.2": 0.9895833333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 31,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 1.0,
+    "0.3": 0.9833333333333333,
+    "0.2": 0.9958333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 32,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.17708333333333334,
+    "0.3": 0.025,
+    "0.2": 0.08541666666666667
+   },
+   "total_codes": 1376,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 33,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.4625,
+    "0.3": 0.6229166666666667,
+    "0.2": 0.5625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 34,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9041666666666667,
+    "0.3": 0.9958333333333333,
+    "0.2": 0.8333333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 35,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9612068965517241,
+    "0.3": 0.91875,
+    "0.2": 0.8895833333333333
+   },
+   "total_codes": 1440,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 36,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8125,
+    "0.3": 0.8083333333333333,
+    "0.2": 0.7435344827586207
+   },
+   "total_codes": 1440,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 37,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9333333333333333,
+    "0.3": 0.84375,
+    "0.2": 0.9020833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 38,
+   "pass_rates_by_distance": {
+    "0.0": 0.9375,
+    "0.1": 1.0,
+    "0.3": 0.9666666666666667,
+    "0.2": 0.9916666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 39,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.48125,
+    "0.3": 0.5395833333333333,
+    "0.2": 0.5770833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 40,
+   "pass_rates_by_distance": {
+    "0.0": 0.1875,
+    "0.1": 0.9666666666666667,
+    "0.3": 0.7958333333333333,
+    "0.2": 0.9166666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 41,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7208333333333333,
+    "0.3": 0.68125,
+    "0.2": 0.5416666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 42,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9958333333333333,
+    "0.3": 0.99375,
+    "0.2": 0.9833333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 43,
+   "pass_rates_by_distance": {
+    "0.0": 0.3125,
+    "0.1": 0.86875,
+    "0.3": 0.8291666666666667,
+    "0.2": 0.9604166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 44,
+   "pass_rates_by_distance": {
+    "0.0": 0.125,
+    "0.1": 0.9458333333333333,
+    "0.3": 0.96875,
+    "0.2": 0.71875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 45,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.99375,
+    "0.3": 0.9375,
+    "0.2": 0.9583333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 46,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7,
+    "0.3": 0.6104166666666667,
+    "0.2": 0.7895833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 47,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9916666666666667,
+    "0.3": 0.9125,
+    "0.2": 0.925
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 48,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9666666666666667,
+    "0.3": 0.9708333333333333,
+    "0.2": 0.9875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 49,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9827586206896551,
+    "0.3": 0.8208333333333333,
+    "0.2": 0.9833333333333333
+   },
+   "total_codes": 1440,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 50,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9916666666666667,
+    "0.3": 0.975,
+    "0.2": 0.9958333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 51,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9875,
+    "0.3": 0.9083333333333333,
+    "0.2": 0.9520833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 52,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9083333333333333,
+    "0.3": 0.9395833333333333,
+    "0.2": 0.95625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 53,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9833333333333333,
+    "0.3": 0.9125,
+    "0.2": 0.8666666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 54,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.17708333333333334,
+    "0.3": 0.24791666666666667,
+    "0.2": 0.2375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 55,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8166666666666667,
+    "0.3": 0.5875,
+    "0.2": 0.83125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 56,
+   "pass_rates_by_distance": {
+    "0.0": 0.25,
+    "0.1": 0.45625,
+    "0.3": 0.5833333333333334,
+    "0.2": 0.5166666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 57,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.40301724137931033,
+    "0.3": 0.5854166666666667,
+    "0.2": 0.55625
+   },
+   "total_codes": 1440,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 58,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.93125,
+    "0.3": 0.7604166666666666,
+    "0.2": 0.8
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 59,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7708333333333334,
+    "0.3": 0.8645833333333334,
+    "0.2": 0.7958333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 60,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9979166666666667,
+    "0.3": 0.8354166666666667,
+    "0.2": 0.9541666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 61,
+   "pass_rates_by_distance": {
+    "0.0": 0.1875,
+    "0.1": 0.39375,
+    "0.3": 0.5979166666666667,
+    "0.2": 0.6604166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 62,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9833333333333333,
+    "0.3": 0.9541666666666667,
+    "0.2": 0.9104166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 63,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6708333333333333,
+    "0.3": 0.8020833333333334,
+    "0.2": 0.6625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 64,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6854166666666667,
+    "0.3": 0.70625,
+    "0.2": 0.32708333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 65,
+   "pass_rates_by_distance": {
+    "0.0": 0.4375,
+    "0.1": 0.4375,
+    "0.3": 0.18333333333333332,
+    "0.2": 0.3145833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 66,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.99375,
+    "0.3": 0.89375,
+    "0.2": 0.83125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 67,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.24166666666666667,
+    "0.3": 0.34375,
+    "0.2": 0.35833333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 68,
+   "pass_rates_by_distance": {
+    "0.0": 0.25,
+    "0.1": 0.9583333333333334,
+    "0.3": 0.8625,
+    "0.2": 0.6375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 69,
+   "pass_rates_by_distance": {
+    "0.0": 0.9375,
+    "0.1": 0.5708333333333333,
+    "0.3": 0.6125,
+    "0.2": 0.33958333333333335
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 70,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.79375,
+    "0.3": 0.9354166666666667,
+    "0.2": 0.95
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 71,
+   "pass_rates_by_distance": {
+    "0.0": 0.25,
+    "0.1": 0.9916666666666667,
+    "0.3": 0.9875,
+    "0.2": 0.9833333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 72,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9895833333333334,
+    "0.3": 0.9395833333333333,
+    "0.2": 0.80625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 73,
+   "pass_rates_by_distance": {
+    "0.0": 0.125,
+    "0.1": 0.78125,
+    "0.3": 0.7166666666666667,
+    "0.2": 0.7770833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 74,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9354166666666667,
+    "0.3": 0.8009259259259259,
+    "0.2": 0.96875
+   },
+   "total_codes": 1408,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 75,
+   "pass_rates_by_distance": {
+    "0.1": 0.3713235294117647,
+    "0.3": 0.5229166666666667,
+    "0.2": 0.63125
+   },
+   "total_codes": 1232,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 76,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9166666666666666,
+    "0.3": 0.725,
+    "0.2": 0.75625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 77,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.21458333333333332,
+    "0.3": 0.11666666666666667,
+    "0.2": 0.10416666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 78,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.8854166666666666,
+    "0.3": 0.6645833333333333,
+    "0.2": 0.7666666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 79,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.95,
+    "0.3": 0.9375,
+    "0.2": 0.6645833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 80,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.42083333333333334,
+    "0.3": 0.38125,
+    "0.2": 0.12916666666666668
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 81,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9229166666666667,
+    "0.3": 0.5333333333333333,
+    "0.2": 0.4395833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 82,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9655172413793104,
+    "0.3": 0.81875,
+    "0.2": 0.9666666666666667
+   },
+   "total_codes": 1440,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 83,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.01875,
+    "0.3": 0.04375,
+    "0.2": 0.03333333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 84,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9541666666666667,
+    "0.3": 0.7354166666666667,
+    "0.2": 0.7604166666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 85,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9958333333333333,
+    "0.3": 0.9833333333333333,
+    "0.2": 0.9416666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 86,
+   "pass_rates_by_distance": {
+    "0.0": 0.125,
+    "0.1": 0.61875,
+    "0.3": 0.5979166666666667,
+    "0.2": 0.6041666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 87,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7166666666666667,
+    "0.3": 0.86875,
+    "0.2": 0.7583333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 88,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7229166666666667,
+    "0.3": 0.7,
+    "0.2": 0.775
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 89,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.8333333333333334,
+    "0.3": 0.6020833333333333,
+    "0.2": 0.74375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 90,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9729166666666667,
+    "0.3": 0.9375,
+    "0.2": 0.925
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 91,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.0,
+    "0.3": 0.0,
+    "0.2": 0.0
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 92,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7375,
+    "0.3": 0.7958333333333333,
+    "0.2": 0.7416666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 93,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.09791666666666667,
+    "0.3": 0.125,
+    "0.2": 0.10625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 94,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.9916666666666667,
+    "0.3": 0.8729166666666667,
+    "0.2": 0.9791666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 95,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.16458333333333333,
+    "0.3": 0.05625,
+    "0.2": 0.08125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 96,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.93125,
+    "0.3": 0.63125,
+    "0.2": 0.6833333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 97,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.89375,
+    "0.3": 0.85,
+    "0.2": 0.9166666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 98,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9625,
+    "0.3": 0.96875,
+    "0.2": 0.8416666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 99,
+   "pass_rates_by_distance": {
+    "0.0": 0.25,
+    "0.1": 0.61875,
+    "0.3": 0.44166666666666665,
+    "0.2": 0.4583333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 100,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.14375,
+    "0.3": 0.15416666666666667,
+    "0.2": 0.15208333333333332
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 101,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7291666666666666,
+    "0.3": 0.78125,
+    "0.2": 0.7208333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 102,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.2375,
+    "0.3": 0.44583333333333336,
+    "0.2": 0.46875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 103,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8104166666666667,
+    "0.3": 0.8125,
+    "0.2": 0.8729166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 104,
+   "pass_rates_by_distance": {
+    "0.0": 0.3125,
+    "0.1": 0.8708333333333333,
+    "0.3": 0.8583333333333333,
+    "0.2": 0.89375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 105,
+   "pass_rates_by_distance": {
+    "0.0": 0.8125,
+    "0.1": 0.6708333333333333,
+    "0.3": 0.6520833333333333,
+    "0.2": 0.5833333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 106,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.925,
+    "0.3": 0.5895833333333333,
+    "0.2": 0.46458333333333335
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 107,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9520833333333333,
+    "0.3": 0.88125,
+    "0.2": 0.9395833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 108,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.04583333333333333,
+    "0.3": 0.075,
+    "0.2": 0.03125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 109,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.2791666666666667,
+    "0.3": 0.3375,
+    "0.2": 0.2375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 110,
+   "pass_rates_by_distance": {
+    "0.0": 0.75,
+    "0.1": 0.38333333333333336,
+    "0.3": 0.47708333333333336,
+    "0.2": 0.5166666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 111,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6020833333333333,
+    "0.3": 0.28958333333333336,
+    "0.2": 0.6104166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 112,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7416666666666667,
+    "0.3": 0.7520833333333333,
+    "0.2": 0.85
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 113,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6020833333333333,
+    "0.3": 0.7770833333333333,
+    "0.2": 0.70625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 114,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.79375,
+    "0.3": 0.7666666666666667,
+    "0.2": 0.8
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 115,
+   "pass_rates_by_distance": {
+    "0.0": 0.4375,
+    "0.1": 0.28958333333333336,
+    "0.3": 0.3458333333333333,
+    "0.2": 0.2833333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 116,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.95,
+    "0.3": 0.9770833333333333,
+    "0.2": 0.9541666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 117,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.94375,
+    "0.3": 0.8145833333333333,
+    "0.2": 0.8604166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 118,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.725,
+    "0.3": 0.6354166666666666,
+    "0.2": 0.7666666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 119,
+   "pass_rates_by_distance": {
+    "0.0": 0.3125,
+    "0.1": 0.041666666666666664,
+    "0.3": 0.01875,
+    "0.2": 0.06458333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 120,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.014583333333333334,
+    "0.3": 0.04583333333333333,
+    "0.2": 0.05416666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 121,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9833333333333333,
+    "0.3": 0.9416666666666667,
+    "0.2": 0.9770833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 122,
+   "pass_rates_by_distance": {
+    "0.0": 0.125,
+    "0.1": 0.54375,
+    "0.3": 0.60625,
+    "0.2": 0.5041666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 123,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.9125,
+    "0.3": 0.84375,
+    "0.2": 0.86875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 124,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6,
+    "0.3": 0.5458333333333333,
+    "0.2": 0.6145833333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 125,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.0875,
+    "0.3": 0.22291666666666668,
+    "0.2": 0.07916666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 126,
+   "pass_rates_by_distance": {
+    "0.0": 0.0625,
+    "0.1": 0.1875,
+    "0.3": 0.20416666666666666,
+    "0.2": 0.2833333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 127,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.18958333333333333,
+    "0.3": 0.23333333333333334,
+    "0.2": 0.28125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 128,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.08333333333333333,
+    "0.3": 0.10625,
+    "0.2": 0.12291666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 129,
+   "pass_rates_by_distance": {
+    "0.1": 0.05416666666666667,
+    "0.3": 0.0020833333333333333,
+    "0.2": 0.016666666666666666
+   },
+   "total_codes": 1440,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 130,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.004166666666666667,
+    "0.3": 0.0,
+    "0.2": 0.0
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 131,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.08541666666666667,
+    "0.3": 0.28125,
+    "0.2": 0.3229166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 132,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.029166666666666667,
+    "0.3": 0.041666666666666664,
+    "0.2": 0.0020833333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 133,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.05,
+    "0.3": 0.0625,
+    "0.2": 0.10416666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 134,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.03958333333333333,
+    "0.3": 0.04791666666666667,
+    "0.2": 0.0375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 135,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.51875,
+    "0.3": 0.5541666666666667,
+    "0.2": 0.5625
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 136,
+   "pass_rates_by_distance": {
+    "0.0": 0.1875,
+    "0.1": 0.9479166666666666,
+    "0.3": 0.9020833333333333,
+    "0.2": 0.9270833333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 137,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.00625,
+    "0.3": 0.03333333333333333,
+    "0.2": 0.12291666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 138,
+   "pass_rates_by_distance": {
+    "0.0": 0.25,
+    "0.1": 0.6375,
+    "0.3": 0.5520833333333334,
+    "0.2": 0.5041666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 139,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.37916666666666665,
+    "0.3": 0.375,
+    "0.2": 0.37083333333333335
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 140,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.03125,
+    "0.3": 0.014583333333333334,
+    "0.2": 0.0375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 141,
+   "pass_rates_by_distance": {
+    "0.0": 0.5625,
+    "0.1": 0.18958333333333333,
+    "0.3": 0.21666666666666667,
+    "0.2": 0.225
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 142,
+   "pass_rates_by_distance": {
+    "0.0": 0.125,
+    "0.1": 0.6291666666666667,
+    "0.3": 0.5020833333333333,
+    "0.2": 0.6041666666666666
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 143,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8854166666666666,
+    "0.3": 0.6729166666666667,
+    "0.2": 0.9645833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 144,
+   "pass_rates_by_distance": {
+    "0.0": 0.25,
+    "0.1": 0.8583333333333333,
+    "0.3": 0.63125,
+    "0.2": 0.71875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 145,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.0,
+    "0.3": 0.0,
+    "0.2": 0.0
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 146,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.575,
+    "0.3": 0.69375,
+    "0.2": 0.675
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 147,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6041666666666666,
+    "0.3": 0.6333333333333333,
+    "0.2": 0.5895833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 148,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.5125,
+    "0.3": 0.48333333333333334,
+    "0.2": 0.5333333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 149,
+   "pass_rates_by_distance": {
+    "0.0": 0.875,
+    "0.1": 0.93125,
+    "0.3": 0.9125,
+    "0.2": 0.8291666666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 150,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.76875,
+    "0.3": 0.9166666666666666,
+    "0.2": 0.8125
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 151,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.5291666666666667,
+    "0.3": 0.7020833333333333,
+    "0.2": 0.6875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 152,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.9104166666666667,
+    "0.3": 0.96875,
+    "0.2": 0.91875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 153,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.66875,
+    "0.3": 0.65,
+    "0.2": 0.6458333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 154,
+   "pass_rates_by_distance": {
+    "0.0": 0.375,
+    "0.1": 0.5854166666666667,
+    "0.3": 0.56875,
+    "0.2": 0.41875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 155,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.2,
+    "0.3": 0.28125,
+    "0.2": 0.21875
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 156,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.8854166666666666,
+    "0.3": 0.86875,
+    "0.2": 0.8729166666666667
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 157,
+   "pass_rates_by_distance": {
+    "0.0": 0.75,
+    "0.1": 0.9291666666666667,
+    "0.3": 0.9375,
+    "0.2": 0.9270833333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 158,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.7541666666666667,
+    "0.3": 0.90625,
+    "0.2": 0.8369565217391305
+   },
+   "total_codes": 1344,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 159,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.4875,
+    "0.3": 0.5854166666666667,
+    "0.2": 0.5395833333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 160,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.6020833333333333,
+    "0.3": 0.46041666666666664,
+    "0.2": 0.5708333333333333
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 161,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.11875,
+    "0.3": 0.23541666666666666,
+    "0.2": 0.2375
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 162,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.3854166666666667,
+    "0.3": 0.6354166666666666,
+    "0.2": 0.35833333333333334
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  },
+  {
+   "prompt_index": 163,
+   "pass_rates_by_distance": {
+    "0.0": 0.0,
+    "0.1": 0.0,
+    "0.3": 0.0,
+    "0.2": 0.0
+   },
+   "total_codes": 1456,
+   "extraction_success_rate": 1.0
+  }
+ ]
+}

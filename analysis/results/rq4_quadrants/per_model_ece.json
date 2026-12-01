@@ -1,0 +1,104 @@
+{
+  "n_models": 8,
+  "models": {
+    "qwen2_5_coder_7b": {
+      "display": "Qwen2.5-Coder-7b",
+      "n_samples": 238624,
+      "accuracy": 0.5872376625989003,
+      "mean_confidence_geometric": 0.8703752977755143,
+      "ece_geometric": 0.2831376351766138,
+      "ece_archived_convention_recomputed": 0.5865061965739671,
+      "ece_archived_csv": 0.5364305760671746,
+      "archived_convention_accuracy": 0.5872376625989003,
+      "archived_convention_exp_underflow_fraction": 0.0
+    },
+    "deepseek_coder_6_7b": {
+      "display": "DS-Coder-6.7b",
+      "n_samples": 238624,
+      "accuracy": 0.6675690626257208,
+      "mean_confidence_geometric": 0.9064275777438088,
+      "ece_geometric": 0.2393594482378142,
+      "ece_archived_convention_recomputed": 0.6675685734935536,
+      "ece_archived_csv": 0.6224945941819389,
+      "archived_convention_accuracy": 0.6675690626257208,
+      "archived_convention_exp_underflow_fraction": 0.0
+    },
+    "codellama7b": {
+      "display": "CodeLlama-7b",
+      "n_samples": 238624,
+      "accuracy": 0.3185848866836529,
+      "mean_confidence_geometric": 0.9103591257969181,
+      "ece_geometric": 0.591774239113265,
+      "ece_archived_convention_recomputed": 0.3183902891605167,
+      "ece_archived_csv": 0.29129648259526003,
+      "archived_convention_accuracy": 0.3185848866836529,
+      "archived_convention_exp_underflow_fraction": 0.0
+    },
+    "codellama13b": {
+      "display": "CodeLlama-13b",
+      "n_samples": 238624,
+      "accuracy": 0.33269495105270214,
+      "mean_confidence_geometric": 0.9362856480472409,
+      "ece_geometric": 0.6086446731243498,
+      "ece_archived_convention_recomputed": 0.31355234865251125,
+      "ece_archived_csv": 0.30059506427688804,
+      "archived_convention_accuracy": 0.33269495105270214,
+      "archived_convention_exp_underflow_fraction": 0.006344709668767601
+    },
+    "llama3_1_8b": {
+      "display": "LLama3.1-8b",
+      "n_samples": 238624,
+      "accuracy": 0.6102780944079389,
+      "mean_confidence_geometric": 0.9272912926443048,
+      "ece_geometric": 0.31843936114942506,
+      "ece_archived_convention_recomputed": 0.6076948343356323,
+      "ece_archived_csv": 0.5631525765043655,
+      "archived_convention_accuracy": 0.6102780944079389,
+      "archived_convention_exp_underflow_fraction": 0.0003687810111304814
+    },
+    "codellama_34b": {
+      "display": "CodeLlama-34b",
+      "n_samples": 238624,
+      "accuracy": 0.42820923293549684,
+      "mean_confidence_geometric": 0.8883056925049834,
+      "ece_geometric": 0.46009645956948664,
+      "ece_archived_convention_recomputed": 0.425551853489924,
+      "ece_archived_csv": 0.38491370526223634,
+      "archived_convention_accuracy": 0.42820923293549684,
+      "archived_convention_exp_underflow_fraction": 0.0
+    },
+    "deepseek_coder_33b": {
+      "display": "DS-Coder-33b",
+      "n_samples": 238624,
+      "accuracy": 0.6349528966072147,
+      "mean_confidence_geometric": 0.9241964063677441,
+      "ece_geometric": 0.2892569969373047,
+      "ece_archived_convention_recomputed": 0.6349325659645702,
+      "ece_archived_csv": 0.588524610908311,
+      "archived_convention_accuracy": 0.6349528966072147,
+      "archived_convention_exp_underflow_fraction": 0.0
+    },
+    "deepseek_coder_v2_lite": {
+      "display": "DS-Coder-V2-Lite",
+      "n_samples": 238624,
+      "accuracy": 0.676637722944884,
+      "mean_confidence_geometric": 0.9505129239636368,
+      "ece_geometric": 0.27387520101875285,
+      "ece_archived_convention_recomputed": 0.6646769235107741,
+      "ece_archived_csv": 0.6155366393815072,
+      "archived_convention_accuracy": 0.676637722944884,
+      "archived_convention_exp_underflow_fraction": 0.0
+    }
+  },
+  "range_geometric": [
+    0.2393594482378142,
+    0.6086446731243498
+  ],
+  "archived_convention_check": {
+    "max_abs_diff_recomputed_vs_csv": 0.050075620506792484,
+    "max_abs_diff_archived_ece_vs_accuracy": 0.01914260240019089,
+    "spearman_archived_ece_vs_accuracy": 0.9523809523809524,
+    "explanation": "投稿版把 sequence_logprob(整段序列总对数概率)取 exp 当置信度,置信度≈0,ECE≈正确率。0.055–0.622 这一范围实际是各模型的正确率,不是校准误差。"
+  },
+  "submitted_range_void": "0.055–0.622 作废:0.055 是 R1-Distill-Qwen-1.5B,且该口径本身不是校准量"
+}

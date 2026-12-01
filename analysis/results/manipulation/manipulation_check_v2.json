@@ -1,0 +1,158 @@
+{
+  "n_variants_total": 14750,
+  "n_subsample": 9000,
+  "n_groups": 164,
+  "n_splits": 5,
+  "grouping": "GroupKFold by base prompt",
+  "scores": "out-of-fold",
+  "P3_personality": {
+    "labels": [
+      "algorithm_expert",
+      "defensive_conservative",
+      "innovative_experimenter",
+      "junior_explorer",
+      "practical_engineer",
+      "senior_architect"
+    ],
+    "confusion_matrix": [
+      [
+        695,
+        58,
+        68,
+        22,
+        401,
+        244
+      ],
+      [
+        129,
+        1125,
+        39,
+        5,
+        146,
+        57
+      ],
+      [
+        100,
+        15,
+        1158,
+        47,
+        105,
+        40
+      ],
+      [
+        125,
+        18,
+        74,
+        1077,
+        189,
+        34
+      ],
+      [
+        413,
+        64,
+        53,
+        31,
+        808,
+        163
+      ],
+      [
+        311,
+        51,
+        54,
+        15,
+        295,
+        771
+      ]
+    ],
+    "oof_accuracy": 0.626,
+    "majority_class": 0.16657194105027828,
+    "chance": 0.16666666666666666,
+    "cohen_kappa": 0.5511463037985656,
+    "per_label_recall": {
+      "algorithm_expert": 0.46706989247311825,
+      "defensive_conservative": 0.7495003331112592,
+      "innovative_experimenter": 0.7904436860068259,
+      "junior_explorer": 0.7099538562953197,
+      "practical_engineer": 0.5274151436031331,
+      "senior_architect": 0.5150300601202404
+    }
+  },
+  "P2_pairwise": {
+    "anxious_vs_calm": {
+      "mean_pos_prob": [
+        0.4254324507404487,
+        0.5402393215576577
+      ],
+      "n": [
+        1138,
+        1031
+      ],
+      "mann_whitney_p": 3.278694164662495e-58,
+      "cliffs_delta": -0.39937082260129314,
+      "rank_biserial": -0.3993708226012931
+    },
+    "frustrated_vs_excited": {
+      "mean_pos_prob": [
+        0.43233065577666746,
+        0.5709661990153087
+      ],
+      "n": [
+        1115,
+        1171
+      ],
+      "mann_whitney_p": 8.764522157782688e-84,
+      "cliffs_delta": -0.4686110143107152,
+      "rank_biserial": -0.4686110143107153
+    },
+    "stressed_vs_confident": {
+      "mean_pos_prob": [
+        0.42918674004961144,
+        0.5499132390983373
+      ],
+      "n": [
+        1151,
+        1245
+      ],
+      "mann_whitney_p": 5.180317365072114e-105,
+      "cliffs_delta": -0.5138950240580044,
+      "rank_biserial": -0.5138950240580045
+    }
+  },
+  "P4_measured_dose": {
+    "emotion": {
+      "metric": "out-of-fold P(intended label | text)",
+      "means_by_d": {
+        "0.1": 0.1731185570439774,
+        "0.2": 0.20183327250244543,
+        "0.3": 0.2252090843791167
+      },
+      "n_by_d": {
+        "0.1": 2992,
+        "0.2": 2983,
+        "0.3": 3025
+      },
+      "jt_U": 15571453.5,
+      "jt_z": 15.440665178730606,
+      "monotonic": true,
+      "cliffs_delta_d3_vs_d1": 0.23092776329164272
+    },
+    "personality": {
+      "metric": "out-of-fold P(intended label | text)",
+      "means_by_d": {
+        "0.1": 0.3528059605134532,
+        "0.2": 0.40866551772875426,
+        "0.3": 0.42210421951604526
+      },
+      "n_by_d": {
+        "0.1": 2992,
+        "0.2": 2983,
+        "0.3": 3025
+      },
+      "jt_U": 14878551.5,
+      "jt_z": 10.276366239564378,
+      "monotonic": true,
+      "cliffs_delta_d3_vs_d1": 0.15286980156450258
+    }
+  },
+  "note_textual_secondary": "文本表面量(编辑距离/Jaccard/长度)见 manipulation_check.json 的 M1_dose;它们仅作次要佐证,主判据是本文件的 P4_measured_dose。"
+}

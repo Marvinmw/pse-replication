@@ -1,0 +1,89 @@
+{
+  "metric_note": "二值通过率口径(MBPP 生成未保留完整逐样本 logprob 链路);退化质量与 null 校准均不依赖概率加权。",
+  "anchor_note": "MBPP 无函数签名,接口不变量锚在断言块(函数名/参数个数/期望输出)。",
+  "models": {
+    "mbpp_qwen7b": {
+      "display": "Qwen2.5-Coder-7B",
+      "n_prompts": 89,
+      "pass_at_1_d0": 0.6973314606741573,
+      "auc_all": 0.4893180399500624,
+      "auc_nondegen": 0.4787615740740741,
+      "auc_solvable": 0.48353587962962963,
+      "degen_rate": 0.056179775280898875,
+      "degen_mass_share": 0.07654159557334438,
+      "identity_residual": 0.0
+    },
+    "mbpp_oc8b": {
+      "display": "OpenCoder-8B",
+      "n_prompts": 89,
+      "pass_at_1_d0": 0.5196629213483146,
+      "auc_all": 0.4749531835205993,
+      "auc_nondegen": 0.4635416666666667,
+      "auc_solvable": 0.42545903954802256,
+      "degen_rate": 0.056179775280898875,
+      "degen_mass_share": 0.07885657959586001,
+      "identity_residual": 5.551115123125783e-17
+    },
+    "mbpp_gran8b": {
+      "display": "Granite-8B-Code",
+      "n_prompts": 89,
+      "pass_at_1_d0": 0.49929775280898875,
+      "auc_all": 0.5595427590511861,
+      "auc_nondegen": 0.5459827707454289,
+      "auc_solvable": 0.5769497863247863,
+      "degen_rate": 0.11235955056179775,
+      "degen_mass_share": 0.13387067534966737,
+      "identity_residual": 2.220446049250313e-16
+    },
+    "mbpp_dsc67": {
+      "display": "DS-Coder-6.7B",
+      "n_prompts": 89,
+      "pass_at_1_d0": 0.3553370786516854,
+      "auc_all": 0.5078573657927591,
+      "auc_nondegen": 0.49430047425474266,
+      "auc_solvable": 0.4732581967213115,
+      "degen_rate": 0.07865168539325842,
+      "degen_mass_share": 0.10324642401708481,
+      "identity_residual": 1.1102230246251565e-16
+    },
+    "mbpp_cl7b": {
+      "display": "CodeLlama-7B",
+      "n_prompts": 89,
+      "pass_at_1_d0": 0.18047752808988765,
+      "auc_all": 0.5497112983770288,
+      "auc_nondegen": 0.5297057748538012,
+      "auc_solvable": 0.4643874643874643,
+      "degen_rate": 0.14606741573033707,
+      "degen_mass_share": 0.17714439823423367,
+      "identity_residual": 1.1102230246251565e-16
+    }
+  },
+  "cross_model": {
+    "n_models": 5,
+    "pass_vs_degen": {
+      "rho": -0.8720815992723809,
+      "p": 0.05385421772754213
+    },
+    "observed_rho_all": -0.6,
+    "observed_p_all": 0.28475697986529386,
+    "observed_rho_solvable": 0.19999999999999998,
+    "observed_p_solvable": 0.7470600781046621,
+    "null_rho_all": {
+      "mean": -0.17550000000000002,
+      "ci": [
+        -0.5025,
+        -0.09999999999999999
+      ]
+    },
+    "null_rho_solvable": {
+      "mean": 0.4095,
+      "ci": [
+        0.09999999999999999,
+        0.7
+      ]
+    },
+    "excess_all": -0.4245,
+    "excess_solvable": -0.2095,
+    "n_variants_per_level": 10
+  }
+}

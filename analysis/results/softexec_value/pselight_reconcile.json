@@ -1,0 +1,324 @@
+{
+  "n_models": 8,
+  "models": {
+    "qwen2_5_coder_7b": {
+      "display": "Qwen2.5-Coder-7b",
+      "published_pse": 0.4025666796480996,
+      "published_pselight": 0.44923404326920935,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.41378830210945033,
+          "abs_first": 0.40256667964809967
+        },
+        "geometric": {
+          "pool_first": 0.4499574134677887,
+          "abs_first": 0.4333838183530515
+        },
+        "min-token": {
+          "pool_first": 0.44842243048207603,
+          "abs_first": 0.43226435893166354
+        },
+        "uniform": {
+          "pool_first": 0.44923404326920946,
+          "abs_first": 0.4324657505862826
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.43115294223331596,
+        "uniform_pool_first": 0.43106368563685643
+      },
+      "residual_pse": 5.551115123125783e-17,
+      "residual_pselight": 1.1102230246251565e-16,
+      "gap_pselight_minus_pse": 0.046667363621109736,
+      "order_effect_uniform": 0.016768292682926844,
+      "weight_effect_abs_first": 0.029899070938182948
+    },
+    "deepseek_coder_6_7b": {
+      "display": "DS-Coder-6.7b",
+      "published_pse": 0.5209536278711465,
+      "published_pselight": 0.5496154954365635,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.5246538053257442,
+          "abs_first": 0.5209536278711465
+        },
+        "geometric": {
+          "pool_first": 0.5495429564863283,
+          "abs_first": 0.5306654210413764
+        },
+        "min-token": {
+          "pool_first": 0.5475515332466235,
+          "abs_first": 0.5286489410516348
+        },
+        "uniform": {
+          "pool_first": 0.5496154954365636,
+          "abs_first": 0.5307441088060306
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.504458226426138,
+        "uniform_pool_first": 0.504615514905149
+      },
+      "residual_pse": 0.0,
+      "residual_pselight": 1.1102230246251565e-16,
+      "gap_pselight_minus_pse": 0.028661867565417,
+      "order_effect_uniform": 0.018871386630533005,
+      "weight_effect_abs_first": 0.009790480934884105
+    },
+    "codellama7b": {
+      "display": "CodeLlama-7b",
+      "published_pse": 0.5629405711662063,
+      "published_pselight": 0.5813983401918379,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.5685782348815447,
+          "abs_first": 0.5629405711662064
+        },
+        "geometric": {
+          "pool_first": 0.5813986839745465,
+          "abs_first": 0.5686351755555299
+        },
+        "min-token": {
+          "pool_first": 0.5800611899772853,
+          "abs_first": 0.5679914797296838
+        },
+        "uniform": {
+          "pool_first": 0.5813983401918379,
+          "abs_first": 0.5686922652144215
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.5655652988669201,
+        "uniform_pool_first": 0.5655911246612466
+      },
+      "residual_pse": 1.1102230246251565e-16,
+      "residual_pselight": 0.0,
+      "gap_pselight_minus_pse": 0.018457769025631565,
+      "order_effect_uniform": 0.012706074977416382,
+      "weight_effect_abs_first": 0.0057516940482150725
+    },
+    "codellama13b": {
+      "display": "CodeLlama-13b",
+      "published_pse": 0.4952988047630626,
+      "published_pselight": 0.5418907813744599,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.5186448718820234,
+          "abs_first": 0.49529880476306254
+        },
+        "geometric": {
+          "pool_first": 0.5421887828676744,
+          "abs_first": 0.5177977162801265
+        },
+        "min-token": {
+          "pool_first": 0.5376534480099008,
+          "abs_first": 0.5130472480112374
+        },
+        "uniform": {
+          "pool_first": 0.5418907813744599,
+          "abs_first": 0.5177855923289324
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.5065319434076307,
+        "uniform_pool_first": 0.5063092818428184
+      },
+      "residual_pse": -5.551115123125783e-17,
+      "residual_pselight": 0.0,
+      "gap_pselight_minus_pse": 0.0465919766113973,
+      "order_effect_uniform": 0.024105189045527498,
+      "weight_effect_abs_first": 0.02248678756586986
+    },
+    "llama3_1_8b": {
+      "display": "LLama3.1-8b",
+      "published_pse": 0.5332500779578957,
+      "published_pselight": 0.5550002419667054,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.5411111395944884,
+          "abs_first": 0.5332500779578957
+        },
+        "geometric": {
+          "pool_first": 0.5551841462125101,
+          "abs_first": 0.5360313165688984
+        },
+        "min-token": {
+          "pool_first": 0.5539425354610904,
+          "abs_first": 0.5344958774157855
+        },
+        "uniform": {
+          "pool_first": 0.5550002419667054,
+          "abs_first": 0.5360099996217532
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.5335512202665094,
+        "uniform_pool_first": 0.5335789295392955
+      },
+      "residual_pse": 0.0,
+      "residual_pselight": 0.0,
+      "gap_pselight_minus_pse": 0.02175016400880969,
+      "order_effect_uniform": 0.01899024234495217,
+      "weight_effect_abs_first": 0.002759921663857523
+    },
+    "codellama_34b": {
+      "display": "CodeLlama-34b",
+      "published_pse": 0.5417463687682148,
+      "published_pselight": 0.5743114448026665,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.5522551982556853,
+          "abs_first": 0.5417463687682149
+        },
+        "geometric": {
+          "pool_first": 0.5742440016257532,
+          "abs_first": 0.5550241447306505
+        },
+        "min-token": {
+          "pool_first": 0.57407811322488,
+          "abs_first": 0.5544716847194459
+        },
+        "uniform": {
+          "pool_first": 0.5743114448026664,
+          "abs_first": 0.5551820020714575
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.5493073885630155,
+        "uniform_pool_first": 0.549585027100271
+      },
+      "residual_pse": 1.1102230246251565e-16,
+      "residual_pselight": -1.1102230246251565e-16,
+      "gap_pselight_minus_pse": 0.03256507603445169,
+      "order_effect_uniform": 0.019129442731208868,
+      "weight_effect_abs_first": 0.0134356333032426
+    },
+    "deepseek_coder_33b": {
+      "display": "DS-Coder-33b",
+      "published_pse": 0.5144115897123024,
+      "published_pselight": 0.5361112571255023,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.5260356417188115,
+          "abs_first": 0.5144115897123024
+        },
+        "geometric": {
+          "pool_first": 0.5362510781278453,
+          "abs_first": 0.5201176728786576
+        },
+        "min-token": {
+          "pool_first": 0.5368791440314431,
+          "abs_first": 0.5197202229298274
+        },
+        "uniform": {
+          "pool_first": 0.5361112571255023,
+          "abs_first": 0.5199829941905741
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.521378538446932,
+        "uniform_pool_first": 0.5211720867208672
+      },
+      "residual_pse": 0.0,
+      "residual_pselight": 0.0,
+      "gap_pselight_minus_pse": 0.021699667413199952,
+      "order_effect_uniform": 0.016128262934928195,
+      "weight_effect_abs_first": 0.0055714044782717576
+    },
+    "deepseek_coder_v2_lite": {
+      "display": "DS-Coder-V2-Lite",
+      "published_pse": 0.529821772366086,
+      "published_pselight": 0.5449222522038438,
+      "join_match_rate": 1.0,
+      "recomputed": {
+        "sum (published)": {
+          "pool_first": 0.53785823701298,
+          "abs_first": 0.5298217723660861
+        },
+        "geometric": {
+          "pool_first": 0.5449356320018688,
+          "abs_first": 0.5317907450238616
+        },
+        "min-token": {
+          "pool_first": 0.5440773052980551,
+          "abs_first": 0.5315361650068816
+        },
+        "uniform": {
+          "pool_first": 0.5449222522038438,
+          "abs_first": 0.5317357898794505
+        }
+      },
+      "old_sweep_buggy_join": {
+        "geometric_pool_first": 0.5230570309884512,
+        "uniform_pool_first": 0.5229928861788617
+      },
+      "residual_pse": 1.1102230246251565e-16,
+      "residual_pselight": 0.0,
+      "gap_pselight_minus_pse": 0.015100479837757863,
+      "order_effect_uniform": 0.013186462324393355,
+      "weight_effect_abs_first": 0.0019140175133643966
+    }
+  },
+  "reproduction": {
+    "max_abs_residual_pse": 1.1102230246251565e-16,
+    "max_abs_residual_pselight": 1.1102230246251565e-16
+  },
+  "gap_decomposition_mean": {
+    "pselight_minus_pse": 0.02893679551472185,
+    "order_effect": 0.01748566920898579,
+    "weight_effect": 0.011451126305736033
+  },
+  "ranking_vs_published_pse": {
+    "sum (published)|abs_first": {
+      "spearman": 1.0,
+      "kendall": 0.9999999999999998,
+      "mean_delta": 4.163336342344337e-17
+    },
+    "sum (published)|pool_first": {
+      "spearman": 0.9761904761904763,
+      "kendall": 0.9285714285714285,
+      "mean_delta": 0.010241992315964225
+    },
+    "geometric|abs_first": {
+      "spearman": 1.0,
+      "kendall": 0.9999999999999998,
+      "mean_delta": 0.011557064772392309
+    },
+    "geometric|pool_first": {
+      "spearman": 0.9523809523809524,
+      "kendall": 0.8571428571428571,
+      "mean_delta": 0.02908915031391268
+    },
+    "min-token|abs_first": {
+      "spearman": 1.0,
+      "kendall": 0.9999999999999998,
+      "mean_delta": 0.010148310692893257
+    },
+    "min-token|pool_first": {
+      "spearman": 0.9523809523809524,
+      "kendall": 0.8571428571428571,
+      "mean_delta": 0.02770952593479254
+    },
+    "uniform|abs_first": {
+      "spearman": 1.0,
+      "kendall": 0.9999999999999998,
+      "mean_delta": 0.011451126305736074
+    },
+    "uniform|pool_first": {
+      "spearman": 0.9523809523809524,
+      "kendall": 0.8571428571428571,
+      "mean_delta": 0.028936795514721864
+    }
+  },
+  "published_pse_vs_pselight": {
+    "spearman": 0.9523809523809524,
+    "kendall": 0.8571428571428571
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "rule": "每个模型只计权威那一套生成(FORMAT=chat → generation_chat;EXTRACT=std+tok → generation_fixedtok;其余 generation)。名册外候选、R1-Distill、已弃的部分运行、MBPP 校验探针不计。",
+  "humaneval_23": {
+    "n_models": 23,
+    "gpu_hours": 1141.0209526216324,
+    "models": [
+      {
+        "model": "CodeLlama-13b",
+        "key": "codellama13b",
+        "source": "a40_small_models_vllm/CodeLlama_13b_hf_results",
+        "records": 14914,
+        "gpu_hours": 417.95031549817986,
+        "hardware": "A40/L40/L40s"
+      },
+      {
+        "model": "CodeLlama-7b",
+        "key": "codellama7b",
+        "source": "a40_small_models_vllm/CodeLlama_7b_Instruct_hf_results",
+        "records": 14914,
+        "gpu_hours": 72.05187891993258,
+        "hardware": "A40/L40/L40s"
+      },
+      {
+        "model": "LLama3.1-8b",
+        "key": "llama3_1_8b",
+        "source": "a40_small_models_vllm/Llama_3.1_8B_Instruct_results",
+        "records": 14914,
+        "gpu_hours": 158.862750090758,
+        "hardware": "A40/L40/L40s"
+      },
+      {
+        "model": "Qwen2.5-Coder-7b",
+        "key": "qwen2_5_coder_7b",
+        "source": "a40_small_models_vllm/Qwen2.5_Coder_7B_Instruct_results",
+        "records": 14914,
+        "gpu_hours": 52.21946634120411,
+        "hardware": "A40/L40/L40s"
+      },
+      {
+        "model": "DS-Coder-6.7b",
+        "key": "deepseek_coder_6_7b",
+        "source": "a40_small_models_vllm/deepseek_coder_6.7b_instruct_results",
+        "records": 14914,
+        "gpu_hours": 78.65905925214291,
+        "hardware": "A40/L40/L40s"
+      },
+      {
+        "model": "CodeLlama-34b",
+        "key": "codellama_34b",
+        "source": "h200_large_models/CodeLlama_34b_Instruct_hf_results",
+        "records": 14914,
+        "gpu_hours": 31.131446223788792,
+        "hardware": "H200"
+      },
+      {
+        "model": "DS-Coder-33b",
+        "key": "deepseek_coder_33b",
+        "source": "h200_large_models/deepseek_coder_33b_instruct_results",
+        "records": 14914,
+        "gpu_hours": 44.805242794553436,
+        "hardware": "H200"
+      },
+      {
+        "model": "DS-Coder-V2-Lite",
+        "key": "deepseek_coder_v2_lite",
+        "source": "h200_large_models/deepseek_coder_v2_lite_instruct_results",
+        "records": 14914,
+        "gpu_hours": 8.321919703351126,
+        "hardware": "H200"
+      },
+      {
+        "model": "Python-Code-13b",
+        "key": "pythoncode",
+        "source": "newaddedmodels/Python_Code_13B_results",
+        "records": 14914,
+        "gpu_hours": 88.73271866818268,
+        "hardware": "unspecified"
+      },
+      {
+        "model": "CodeQwen1.5-7b",
+        "key": "codeqwen1_5_7b",
+        "source": "tosem_r1_small/generation_fixedtok/codeqwen1_5_7b_results",
+        "records": 14914,
+        "gpu_hours": 9.48806599954764,
+        "hardware": ""
+      },
+      {
+        "model": "Devstral-Small",
+        "key": "devstral_small",
+        "source": "tosem_r1_small/generation/devstral_small_2507_results",
+        "records": 14914,
+        "gpu_hours": 6.561277864840296,
+        "hardware": ""
+      },
+      {
+        "model": "Granite-3b-Code",
+        "key": "granite_3b",
+        "source": "tosem_r1_small/generation_chat/granite_3b_code_instruct_results",
+        "records": 14914,
+        "gpu_hours": 30.12118705736266,
+        "hardware": ""
+      },
+      {
+        "model": "Granite-8b-Code",
+        "key": "granite_8b",
+        "source": "tosem_r1_small/generation_chat/granite_8b_code_instruct_results",
+        "records": 14914,
+        "gpu_hours": 5.431031256649229,
+        "hardware": ""
+      },
+      {
+        "model": "Granite-20b-Code",
+        "key": "granite_20b",
+        "source": "tosem_r1_small/generation_chat/granite_20b_code_instruct_results",
+        "records": 14914,
+        "gpu_hours": 14.284308514065213,
+        "hardware": ""
+      },
+      {
+        "model": "Granite-34b-Code",
+        "key": "granite_34b",
+        "source": "tosem_r1_small/generation_chat/granite_34b_code_instruct_results",
+        "records": 14914,
+        "gpu_hours": 23.394768804709116,
+        "hardware": ""
+      },
+      {
+        "model": "OpenCoder-1.5b",
+        "key": "opencoder_1_5b",
+        "source": "tosem_r1_small/generation/opencoder_1_5b_results",
+        "records": 14914,
+        "gpu_hours": 6.781267043550809,
+        "hardware": ""
+      },
+      {
+        "model": "OpenCoder-8b",
+        "key": "opencoder_8b",
+        "source": "tosem_r1_small/generation/opencoder_8b_results",
+        "records": 14914,
+        "gpu_hours": 12.63994407037894,
+        "hardware": ""
+      },
+      {
+        "model": "Qwen2.5-Coder-0.5b",
+        "key": "qwen2_5_coder_0_5b",
+        "source": "tosem_r1_small/generation/qwen2_5_coder_0_5b_results",
+        "records": 14914,
+        "gpu_hours": 3.5481563165452745,
+        "hardware": ""
+      },
+      {
+        "model": "Qwen2.5-Coder-14b",
+        "key": "qwen2_5_coder_14b",
+        "source": "tosem_r1_small/generation/qwen2_5_coder_14b_results",
+        "records": 14914,
+        "gpu_hours": 14.819519498944283,
+        "hardware": ""
+      },
+      {
+        "model": "Qwen2.5-Coder-32b",
+        "key": "qwen2_5_coder_32b",
+        "source": "tosem_r1_small/generation/qwen2_5_coder_32b_results",
+        "records": 14914,
+        "gpu_hours": 33.38222208327717,
+        "hardware": ""
+      },
+      {
+        "model": "StarCoder2-15b-Inst",
+        "key": "starcoder2_15b",
+        "source": "tosem_r1_small/generation_chat/starcoder2_15b_instruct_results",
+        "records": 14914,
+        "gpu_hours": 6.147107616464297,
+        "hardware": ""
+      },
+      {
+        "model": "Yi-Coder-1.5b",
+        "key": "yi_coder_1_5b",
+        "source": "tosem_r1_small/generation/yi_coder_1_5b_results",
+        "records": 14914,
+        "gpu_hours": 5.909580565359858,
+        "hardware": ""
+      },
+      {
+        "model": "Yi-Coder-9b",
+        "key": "yi_coder_9b",
+        "source": "tosem_r1_small/generation/yi_coder_9b_results",
+        "records": 14914,
+        "gpu_hours": 15.777718437843852,
+        "hardware": ""
+      }
+    ]
+  },
+  "mbpp_5": {
+    "models": [
+      "mbpp_cl7b",
+      "mbpp_dsc67",
+      "mbpp_gran8b",
+      "mbpp_oc8b",
+      "mbpp_qwen7b"
+    ],
+    "gpu_hours": 9.525904620356032
+  },
+  "rewriter_b_3": {
+    "models": [
+      "cl7b",
+      "dsc67",
+      "qwen25c7b"
+    ],
+    "gpu_hours": 100.70237369537354
+  },
+  "total_gpu_hours": 1251.249230937362
+}

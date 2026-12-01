@@ -1,0 +1,25 @@
+{
+  "n_models": 23,
+  "unit_note": "One observation per model. Families with one model are excluded from the test.",
+  "A_by_architecture": {
+    "groups": [
+      "Llama",
+      "Qwen",
+      "DeepSeek",
+      "Granite",
+      "OpenCoder",
+      "Yi"
+    ],
+    "H": 2.9722943722943853,
+    "p": 0.7042574071929839,
+    "epsilon_squared": -0.13518037518037432,
+    "n_per_group": {
+      "Llama": 5,
+      "Qwen": 5,
+      "DeepSeek": 3,
+      "Granite": 4,
+      "OpenCoder": 2,
+      "Yi": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "label": "HumanEval / deepseek-chat (论文现有)",
+  "invariant": "signature",
+  "checked": 14750,
+  "skipped_no_anchor": 0,
+  "violations": 55,
+  "violation_rate": 0.003728813559322034,
+  "violation_rate_ci95_wilson": [
+    0.002866086411019383,
+    0.004849969040723472
+  ],
+  "categories": {
+    "ok": 14604,
+    "ok_param_renamed": 91,
+    "def_line_absent": 55
+  },
+  "per_distance": {
+    "0.1": {
+      "n": 4912,
+      "violations": 0,
+      "rate": 0.0,
+      "ci95_wilson": [
+        0.0,
+        0.000781444815638386
+      ]
+    },
+    "0.2": {
+      "n": 4918,
+      "violations": 35,
+      "rate": 0.0071167141114274095,
+      "ci95_wilson": [
+        0.005121700368287945,
+        0.009881110965696578
+      ]
+    },
+    "0.3": {
+      "n": 4920,
+      "violations": 20,
+      "rate": 0.0040650406504065045,
+      "ci95_wilson": [
+        0.0026330956590060774,
+        0.00627081791927178
+      ]
+    }
+  }
+}

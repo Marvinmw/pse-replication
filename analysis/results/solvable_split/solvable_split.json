@@ -1,0 +1,188 @@
+{
+ "meta": {
+  "min_solvable": 20,
+  "seed": 20261015,
+  "reps": 20,
+  "n_models": 22,
+  "n_included": 22,
+  "note": "d=0 的采样对半分:前半判可解,后半作基线。筛选与测量独立。"
+ },
+ "models": {
+  "codeqwen_fixedtok": {
+   "auc_solvable_split": 0.577383620819743,
+   "sd": 0.0024777373483544844,
+   "n_solvable_split": 137.1,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "devstral_small_2507": {
+   "auc_solvable_split": 0.2710679699945585,
+   "sd": 0.0049178320110049726,
+   "n_solvable_split": 129.7,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "granite_20b_chat": {
+   "auc_solvable_split": 0.46909340649232256,
+   "sd": 0.0038082358731646804,
+   "n_solvable_split": 91.9,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "granite_34b_chat": {
+   "auc_solvable_split": 0.12068077003088466,
+   "sd": 0.007005386533623237,
+   "n_solvable_split": 118.3,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "granite_3b_chat": {
+   "auc_solvable_split": 0.4341266363535291,
+   "sd": 0.007267017124411129,
+   "n_solvable_split": 86.95,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "granite_8b_chat": {
+   "auc_solvable_split": 0.503802025142404,
+   "sd": 0.005701768228348053,
+   "n_solvable_split": 87.9,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "opencoder_1_5b": {
+   "auc_solvable_split": 0.5244194385118963,
+   "sd": 0.0023543547984624883,
+   "n_solvable_split": 127.1,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "opencoder_8b": {
+   "auc_solvable_split": 0.5482708208145242,
+   "sd": 0.0019449259977393186,
+   "n_solvable_split": 140.05,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "qwen2_5_coder_0_5b": {
+   "auc_solvable_split": 0.4904368796722099,
+   "sd": 0.003526142434098815,
+   "n_solvable_split": 98.9,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "qwen2_5_coder_14b": {
+   "auc_solvable_split": 0.43344951005519405,
+   "sd": 0.0022525849443540812,
+   "n_solvable_split": 153.55,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "qwen2_5_coder_32b": {
+   "auc_solvable_split": 0.5597646111181911,
+   "sd": 0.002216490899500034,
+   "n_solvable_split": 150.8,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "starcoder2_15b_chat": {
+   "auc_solvable_split": 0.07383804522295342,
+   "sd": 0.0084583000022553,
+   "n_solvable_split": 116.35,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "yi_coder_1_5b": {
+   "auc_solvable_split": 0.5198709635019935,
+   "sd": 0.003926630037770821,
+   "n_solvable_split": 119.55,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "yi_coder_9b": {
+   "auc_solvable_split": 0.5545921494299456,
+   "sd": 0.0030166209415598113,
+   "n_solvable_split": 128.75,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "codellama13b": {
+   "auc_solvable_split": 0.48750196462598583,
+   "sd": 0.007717084708791452,
+   "n_solvable_split": 97.25,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "codellama7b": {
+   "auc_solvable_split": 0.5309982845314776,
+   "sd": 0.004348581322314051,
+   "n_solvable_split": 77.55,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "codellama_34b": {
+   "auc_solvable_split": 0.5594774448930734,
+   "sd": 0.005577412479626625,
+   "n_solvable_split": 94.15,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "deepseek_coder_33b": {
+   "auc_solvable_split": 0.5362911108198666,
+   "sd": 0.004079234702476316,
+   "n_solvable_split": 128.05,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "deepseek_coder_6_7b": {
+   "auc_solvable_split": 0.54583440220944,
+   "sd": 0.0031178077716409085,
+   "n_solvable_split": 133.9,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "deepseek_coder_v2_lite": {
+   "auc_solvable_split": 0.5364777126514044,
+   "sd": 0.002494603574373243,
+   "n_solvable_split": 138.8,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "llama3_1_8b": {
+   "auc_solvable_split": 0.546895894929426,
+   "sd": 0.004671133821047867,
+   "n_solvable_split": 121.8,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  },
+  "qwen2_5_coder_7b": {
+   "auc_solvable_split": 0.43981483924614634,
+   "sd": 0.002491683055494915,
+   "n_solvable_split": 144.9,
+   "n_prompts": 164,
+   "reps": 20,
+   "included": true
+  }
+ }
+}

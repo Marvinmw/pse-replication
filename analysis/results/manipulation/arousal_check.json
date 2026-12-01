@@ -1,0 +1,190 @@
+{
+  "axis": "arousal",
+  "method": "与 valence_direction 同法:按 circumplex 坐标取极端组训二分类,GroupKFold 按原始题目分组,逐类取折外平均概率,再与坐标做 Spearman。",
+  "extreme_threshold": 0.3,
+  "high_arousal_labels": [
+    "anxious",
+    "confident",
+    "excited",
+    "focused",
+    "frustrated",
+    "stressed"
+  ],
+  "low_arousal_labels": [
+    "calm",
+    "tired"
+  ],
+  "class_balance_note": "唤醒轴是 6 对 2,效价轴是 4 对 4;低唤醒组只有 calm 与 tired,训练集类别不平衡,这是两条检验的口径差异。",
+  "n_variants_total": 14750,
+  "n_subsample": 9000,
+  "n_groups": 164,
+  "n_splits": 5,
+  "grouping": "GroupKFold by base prompt",
+  "scores": "out-of-fold",
+  "seed": 20260928,
+  "arousal_direction": {
+    "spearman_rho": 0.5476190476190477,
+    "p": 0.1600256425388966,
+    "n_labels": 8,
+    "expected": [
+      -0.8,
+      -0.6,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "observed": [
+      0.6335057772332454,
+      0.7783019400381281,
+      0.7891434282096355,
+      0.7729560677444124,
+      0.8316364601968618,
+      0.8253478541434148,
+      0.7371688368912666,
+      0.8334092998036162
+    ]
+  },
+  "per_label": {
+    "tired": {
+      "expected_arousal": -0.8,
+      "mean_high_arousal_prob": 0.6335057772332454,
+      "n": 1096,
+      "in_training_extremes": true
+    },
+    "calm": {
+      "expected_arousal": -0.6,
+      "mean_high_arousal_prob": 0.7783019400381281,
+      "n": 1031,
+      "in_training_extremes": true
+    },
+    "confident": {
+      "expected_arousal": 0.4,
+      "mean_high_arousal_prob": 0.7891434282096355,
+      "n": 1245,
+      "in_training_extremes": true
+    },
+    "focused": {
+      "expected_arousal": 0.5,
+      "mean_high_arousal_prob": 0.7729560677444124,
+      "n": 1053,
+      "in_training_extremes": true
+    },
+    "frustrated": {
+      "expected_arousal": 0.6,
+      "mean_high_arousal_prob": 0.8316364601968618,
+      "n": 1115,
+      "in_training_extremes": true
+    },
+    "anxious": {
+      "expected_arousal": 0.7,
+      "mean_high_arousal_prob": 0.8253478541434148,
+      "n": 1138,
+      "in_training_extremes": true
+    },
+    "stressed": {
+      "expected_arousal": 0.8,
+      "mean_high_arousal_prob": 0.7371688368912666,
+      "n": 1151,
+      "in_training_extremes": true
+    },
+    "excited": {
+      "expected_arousal": 0.9,
+      "mean_high_arousal_prob": 0.8334092998036162,
+      "n": 1171,
+      "in_training_extremes": true
+    }
+  },
+  "pairwise": {
+    "excited_vs_tired": {
+      "mean_high_arousal_prob": [
+        0.8334092998036162,
+        0.6335057772332454
+      ],
+      "n": [
+        1171,
+        1096
+      ],
+      "expected_arousal": [
+        0.9,
+        -0.8
+      ],
+      "mann_whitney_p": 6.281357948774004e-284,
+      "cliffs_delta": 0.8739286404408235
+    },
+    "stressed_vs_calm": {
+      "mean_high_arousal_prob": [
+        0.7371688368912666,
+        0.7783019400381281
+      ],
+      "n": [
+        1151,
+        1031
+      ],
+      "expected_arousal": [
+        0.8,
+        -0.6
+      ],
+      "mann_whitney_p": 8.501053864334171e-31,
+      "cliffs_delta": -0.28571031304958955
+    },
+    "anxious_vs_calm": {
+      "mean_high_arousal_prob": [
+        0.8253478541434148,
+        0.7783019400381281
+      ],
+      "n": [
+        1138,
+        1031
+      ],
+      "expected_arousal": [
+        0.7,
+        -0.6
+      ],
+      "mann_whitney_p": 3.706820913954351e-40,
+      "cliffs_delta": 0.3293584299714134
+    }
+  },
+  "reference_valence": {
+    "spearman_rho": 0.762,
+    "source": "results/manipulation/manipulation_check.json -> M2_emotion.valence_direction"
+  },
+  "balanced_robustness": {
+    "why": "唤醒轴 6 对 2,未平衡时所有类的概率都 > 0.5(基线率 0.76),概率区间被压缩。",
+    "class_weight": "balanced",
+    "spearman_rho": 0.5476190476190477,
+    "p": 0.1600256425388966,
+    "expected": [
+      -0.8,
+      -0.6,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "observed": [
+      0.4040317581674509,
+      0.5845661925611438,
+      0.604665122786376,
+      0.5772818747319524,
+      0.6808889431359446,
+      0.6684008011854402,
+      0.5324410242842355,
+      0.6856960182353758
+    ],
+    "per_label": {
+      "tired": 0.4040317581674509,
+      "calm": 0.5845661925611438,
+      "confident": 0.604665122786376,
+      "focused": 0.5772818747319524,
+      "frustrated": 0.6808889431359446,
+      "anxious": 0.6684008011854402,
+      "stressed": 0.5324410242842355,
+      "excited": 0.6856960182353758
+    }
+  }
+}

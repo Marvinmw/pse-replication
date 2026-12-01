@@ -1,0 +1,208 @@
+{
+ "note": "every 7th record of each generation file; cap = max tokens observed (512); cot = output contains </think> or starts with Okay/Alright/Hmm/So I; has_return = a return statement appears",
+ "files": {
+  "test_results/a40_small_models_vllm/generation/deepseek_ai_DeepSeek_R1_Distill_Qwen_1.5B_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 464,
+     "at_cap": 0.9956896551724138,
+     "cot": 0.04525862068965517,
+     "has_return": 0.19181034482758622
+    },
+    "0.1": {
+     "n": 11008,
+     "at_cap": 0.9944585755813954,
+     "cot": 0.08048691860465117,
+     "has_return": 0.15125363372093023
+    },
+    "0.2": {
+     "n": 11984,
+     "at_cap": 0.9916555407209613,
+     "cot": 0.08311081441922563,
+     "has_return": 0.16496995994659547
+    },
+    "0.3": {
+     "n": 10640,
+     "at_cap": 0.9905075187969925,
+     "cot": 0.093796992481203,
+     "has_return": 0.17349624060150376
+    }
+   }
+  },
+  "test_results/a40_small_models_vllm/generation/deepseek_ai_DeepSeek_R1_Distill_Qwen_7B_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 464,
+     "at_cap": 0.9892241379310345,
+     "cot": 0.07543103448275862,
+     "has_return": 0.7693965517241379
+    },
+    "0.1": {
+     "n": 11008,
+     "at_cap": 0.9925508720930233,
+     "cot": 0.08938953488372094,
+     "has_return": 0.5797601744186046
+    },
+    "0.2": {
+     "n": 11984,
+     "at_cap": 0.9956608811748998,
+     "cot": 0.07726969292389853,
+     "has_return": 0.532543391188251
+    },
+    "0.3": {
+     "n": 10640,
+     "at_cap": 0.9919172932330828,
+     "cot": 0.08026315789473684,
+     "has_return": 0.543515037593985
+    }
+   }
+  },
+  "test_results/a40_small_models_vllm/generation/deepseek_ai_DeepSeek_R1_Distill_Qwen_14B_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 272,
+     "at_cap": 0.8676470588235294,
+     "cot": 0.28308823529411764,
+     "has_return": 0.9742647058823529
+    },
+    "0.1": {
+     "n": 10816,
+     "at_cap": 0.9533099112426036,
+     "cot": 0.5311575443786982,
+     "has_return": 0.7512019230769231
+    },
+    "0.2": {
+     "n": 12384,
+     "at_cap": 0.9520348837209303,
+     "cot": 0.5625807493540051,
+     "has_return": 0.7268249354005168
+    },
+    "0.3": {
+     "n": 10624,
+     "at_cap": 0.9546310240963856,
+     "cot": 0.5278614457831325,
+     "has_return": 0.7539533132530121
+    }
+   }
+  },
+  "test_results/a40_small_models_vllm/generation/deepseek_ai_DeepSeek_R1_Distill_Llama_8B_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 464,
+     "at_cap": 0.9612068965517241,
+     "cot": 0.04310344827586207,
+     "has_return": 0.8599137931034483
+    },
+    "0.1": {
+     "n": 11504,
+     "at_cap": 0.9867002781641169,
+     "cot": 0.1553372739916551,
+     "has_return": 0.838404033379694
+    },
+    "0.2": {
+     "n": 11488,
+     "at_cap": 0.9862465181058496,
+     "cot": 0.1724408077994429,
+     "has_return": 0.7663649025069638
+    },
+    "0.3": {
+     "n": 10640,
+     "at_cap": 0.9875,
+     "cot": 0.14342105263157895,
+     "has_return": 0.7972744360902255
+    }
+   }
+  },
+  "test_results/h200_large_models/generation/deepseek_ai_DeepSeek_R1_Distill_Qwen_32B_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 464,
+     "at_cap": 0.6702586206896551,
+     "cot": 0.5431034482758621,
+     "has_return": 0.9439655172413793
+    },
+    "0.1": {
+     "n": 11008,
+     "at_cap": 0.9040697674418605,
+     "cot": 0.8503815406976745,
+     "has_return": 0.3085029069767442
+    },
+    "0.2": {
+     "n": 11984,
+     "at_cap": 0.9097963951935915,
+     "cot": 0.865737650200267,
+     "has_return": 0.3049899866488652
+    },
+    "0.3": {
+     "n": 10640,
+     "at_cap": 0.9112781954887218,
+     "cot": 0.8542293233082707,
+     "has_return": 0.3263157894736842
+    }
+   }
+  },
+  "test_results/a40_small_models_vllm/generation/Qwen2.5_Coder_7B_Instruct_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 464,
+     "at_cap": 0.3232758620689655,
+     "cot": 0.0,
+     "has_return": 0.7629310344827587
+    },
+    "0.1": {
+     "n": 11008,
+     "at_cap": 0.07903343023255814,
+     "cot": 0.0,
+     "has_return": 0.7125726744186046
+    },
+    "0.2": {
+     "n": 11984,
+     "at_cap": 0.0742656875834446,
+     "cot": 0.0,
+     "has_return": 0.7832109479305741
+    },
+    "0.3": {
+     "n": 10640,
+     "at_cap": 0.07631578947368421,
+     "cot": 0.0,
+     "has_return": 0.8035714285714286
+    }
+   }
+  },
+  "test_results/a40_small_models_vllm/generation/deepseek_coder_6.7b_instruct_results.jsonl": {
+   "cap": 512,
+   "by_d": {
+    "0.0": {
+     "n": 464,
+     "at_cap": 1.0,
+     "cot": 0.0,
+     "has_return": 0.9461206896551724
+    },
+    "0.1": {
+     "n": 11008,
+     "at_cap": 1.0,
+     "cot": 0.0,
+     "has_return": 0.9970021802325582
+    },
+    "0.2": {
+     "n": 11984,
+     "at_cap": 0.9998331108144193,
+     "cot": 0.0,
+     "has_return": 0.9968291054739653
+    },
+    "0.3": {
+     "n": 10640,
+     "at_cap": 1.0,
+     "cot": 0.0,
+     "has_return": 0.9958646616541353
+    }
+   }
+  }
+ }
+}

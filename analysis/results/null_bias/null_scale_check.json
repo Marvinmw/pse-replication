@@ -1,0 +1,238 @@
+{
+  "note": "逐模型 null 检验的尺度核对(2026-11-28)。",
+  "models": {
+    "codellama13b": {
+      "display": "CodeLlama-13b",
+      "pse": 0.4952988047630626,
+      "observed_matched_scale": 0.5177855923289324,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6102921042231255,
+      "margin_matched_scale": 0.09587113051433771,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "codellama_34b": {
+      "display": "CodeLlama-34b",
+      "pse": 0.5417463687682148,
+      "observed_matched_scale": 0.5551820020714575,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6145133948735321,
+      "margin_matched_scale": 0.06233835136124355,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "codellama7b": {
+      "display": "CodeLlama-7b",
+      "pse": 0.5629405711662063,
+      "observed_matched_scale": 0.5686922652144215,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6216880857610659,
+      "margin_matched_scale": 0.056154385361459336,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "codeqwen1_5_7b": {
+      "display": "CodeQwen1.5-7b",
+      "pse": 0.5484135255921809,
+      "observed_matched_scale": 0.5478421019842382,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6153352599932249,
+      "margin_matched_scale": 0.07061594905460555,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "deepseek_coder_33b": {
+      "display": "DS-Coder-33b",
+      "pse": 0.5144115897123024,
+      "observed_matched_scale": 0.5199829941905741,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6093000508130083,
+      "margin_matched_scale": 0.09321701145531569,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "deepseek_coder_6_7b": {
+      "display": "DS-Coder-6.7b",
+      "pse": 0.5209536278711465,
+      "observed_matched_scale": 0.5307441088060306,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6113903709349594,
+      "margin_matched_scale": 0.08434839204085287,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "deepseek_coder_v2_lite": {
+      "display": "DS-Coder-V2-Lite",
+      "pse": 0.529821772366086,
+      "observed_matched_scale": 0.5317357898794505,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6124165466915086,
+      "margin_matched_scale": 0.08410296350808344,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "devstral_small": {
+      "display": "Devstral-Small",
+      "pse": 0.32874096395095453,
+      "observed_matched_scale": 0.3265755961002755,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.5950886404697381,
+      "margin_matched_scale": 0.2734297816097517,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "granite_20b": {
+      "display": "Granite-20b-Code",
+      "pse": 0.518386989598252,
+      "observed_matched_scale": 0.5188644752826838,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6122076487691961,
+      "margin_matched_scale": 0.09699251432887901,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "granite_34b": {
+      "display": "Granite-34b-Code",
+      "pse": 0.26812736129650383,
+      "observed_matched_scale": 0.2680978997289973,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6095263098464319,
+      "margin_matched_scale": 0.34548957627597116,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "granite_3b": {
+      "display": "Granite-3b-Code",
+      "pse": 0.5160801511138742,
+      "observed_matched_scale": 0.5186459195513548,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6148044404923215,
+      "margin_matched_scale": 0.09940111776797678,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "granite_8b": {
+      "display": "Granite-8b-Code",
+      "pse": 0.5393542181159605,
+      "observed_matched_scale": 0.5396574113011247,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6218984304426378,
+      "margin_matched_scale": 0.08499763188993226,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "llama3_1_8b": {
+      "display": "LLama3.1-8b",
+      "pse": 0.5332500779578957,
+      "observed_matched_scale": 0.5360099996217532,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6100213485207768,
+      "margin_matched_scale": 0.07797414954265514,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "opencoder_1_5b": {
+      "display": "OpenCoder-1.5b",
+      "pse": 0.5266174502180424,
+      "observed_matched_scale": 0.5265424160681468,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6100297820686542,
+      "margin_matched_scale": 0.08803150274395799,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "opencoder_8b": {
+      "display": "OpenCoder-8b",
+      "pse": 0.5387863230165568,
+      "observed_matched_scale": 0.538782729473436,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6107572549683831,
+      "margin_matched_scale": 0.07567847620632917,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "pythoncode": {
+      "display": "Python-Code-13b",
+      "pse": 0.5299922884252921,
+      "observed_matched_scale": 0.5422022196412439,
+      "kind": "binary_abs_first_rebuilt",
+      "null_lowest_2.5pct": 0.6204100327461608,
+      "margin_matched_scale": 0.08144637312072533,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "qwen2_5_coder_0_5b": {
+      "display": "Qwen2.5-Coder-0.5b",
+      "pse": 0.5122465922028396,
+      "observed_matched_scale": 0.5124036444079548,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6055155050248421,
+      "margin_matched_scale": 0.09752861197190066,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "qwen2_5_coder_14b": {
+      "display": "Qwen2.5-Coder-14b",
+      "pse": 0.42625556778742146,
+      "observed_matched_scale": 0.4262880277099159,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.5850615754855466,
+      "margin_matched_scale": 0.1631901720981238,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "qwen2_5_coder_32b": {
+      "display": "Qwen2.5-Coder-32b",
+      "pse": 0.5371787360467457,
+      "observed_matched_scale": 0.5371627241390435,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.612467042118338,
+      "margin_matched_scale": 0.07902824808317865,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "qwen2_5_coder_7b": {
+      "display": "Qwen2.5-Coder-7b",
+      "pse": 0.4025666796480996,
+      "observed_matched_scale": 0.4324657505862826,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.5891671959688347,
+      "margin_matched_scale": 0.16073996446565958,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "starcoder2_15b": {
+      "display": "StarCoder2-15b-Inst",
+      "pse": 0.2431312870235091,
+      "observed_matched_scale": 0.24320940605239386,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.608723711325655,
+      "margin_matched_scale": 0.3691041948961157,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "yi_coder_1_5b": {
+      "display": "Yi-Coder-1.5b",
+      "pse": 0.5082280264248029,
+      "observed_matched_scale": 0.5083113338317291,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.6078702292231255,
+      "margin_matched_scale": 0.1033794478417126,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    },
+    "yi_coder_9b": {
+      "display": "Yi-Coder-9b",
+      "pse": 0.5305333311500479,
+      "observed_matched_scale": 0.5306262751923496,
+      "kind": "binary_abs_first",
+      "null_lowest_2.5pct": 0.611504876637308,
+      "margin_matched_scale": 0.08447964875751501,
+      "sensitive_pse_vs_binary_null": true,
+      "sensitive_matched_scale": true
+    }
+  },
+  "n_sensitive_pse_vs_binary_null": 23,
+  "n_sensitive_matched_scale": 23,
+  "n_models": 23
+}

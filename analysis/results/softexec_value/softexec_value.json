@@ -1,0 +1,246 @@
+{
+  "n": 23,
+  "rows": [
+    {
+      "model": "codellama_34b",
+      "source": "paper",
+      "auc_pse": 0.5417463687682148,
+      "auc_light": 0.5743114448026665,
+      "pass_at_1": 0.4302591463414634,
+      "ece": 0.46009645956948664
+    },
+    {
+      "model": "codellama13b",
+      "source": "paper",
+      "auc_pse": 0.4952988047630626,
+      "auc_light": 0.5418907813744599,
+      "pass_at_1": 0.3803353658536585,
+      "ece": 0.6086446731243498
+    },
+    {
+      "model": "codellama7b",
+      "source": "paper",
+      "auc_pse": 0.5629405711662063,
+      "auc_light": 0.5813983401918379,
+      "pass_at_1": 0.3559451219512195,
+      "ece": 0.591774239113265
+    },
+    {
+      "model": "llama3_1_8b",
+      "source": "paper",
+      "auc_pse": 0.5332500779578957,
+      "auc_light": 0.5550002419667054,
+      "pass_at_1": 0.6208079268292683,
+      "ece": 0.31843936114942506
+    },
+    {
+      "model": "pythoncode",
+      "source": "paper",
+      "auc_pse": 0.5299922884252921,
+      "auc_light": 0.556352634210866,
+      "pass_at_1": 0.2839176829268293,
+      "ece": null
+    },
+    {
+      "model": "qwen2_5_coder_7b",
+      "source": "paper",
+      "auc_pse": 0.4025666796480996,
+      "auc_light": 0.44923404326920935,
+      "pass_at_1": 0.8201219512195121,
+      "ece": 0.2831376351766138
+    },
+    {
+      "model": "deepseek_coder_33b",
+      "source": "paper",
+      "auc_pse": 0.5144115897123024,
+      "auc_light": 0.5361112571255023,
+      "pass_at_1": 0.6749237804878049,
+      "ece": 0.2892569969373047
+    },
+    {
+      "model": "deepseek_coder_v2_lite",
+      "source": "paper",
+      "auc_pse": 0.529821772366086,
+      "auc_light": 0.5449222522038438,
+      "pass_at_1": 0.754954268292683,
+      "ece": 0.27387520101875285
+    },
+    {
+      "model": "deepseek_coder_6_7b",
+      "source": "paper",
+      "auc_pse": 0.5209536278711465,
+      "auc_light": 0.5496154954365635,
+      "pass_at_1": 0.7176067073170732,
+      "ece": 0.2393594482378142
+    },
+    {
+      "model": "codeqwen_fixedtok",
+      "source": "new",
+      "auc_pse": 0.5484135255921809,
+      "auc_light": 0.5586525694639131,
+      "pass_at_1": 0.7671493902439024,
+      "ece": null
+    },
+    {
+      "model": "devstral_small_2507",
+      "source": "new",
+      "auc_pse": 0.32874096395095453,
+      "auc_light": 0.3424293033083245,
+      "pass_at_1": 0.6310975609756098,
+      "ece": null
+    },
+    {
+      "model": "granite_20b_chat",
+      "source": "new",
+      "auc_pse": 0.518386989598252,
+      "auc_light": 0.5286875934492103,
+      "pass_at_1": 0.48589939024390244,
+      "ece": null
+    },
+    {
+      "model": "granite_34b_chat",
+      "source": "new",
+      "auc_pse": 0.26812736129650383,
+      "auc_light": 0.26898712737127367,
+      "pass_at_1": 0.600609756097561,
+      "ece": null
+    },
+    {
+      "model": "granite_3b_chat",
+      "source": "new",
+      "auc_pse": 0.5160801511138742,
+      "auc_light": 0.5295255978524482,
+      "pass_at_1": 0.3708079268292683,
+      "ece": null
+    },
+    {
+      "model": "granite_8b_chat",
+      "source": "new",
+      "auc_pse": 0.5393542181159605,
+      "auc_light": 0.554566113369467,
+      "pass_at_1": 0.4092987804878049,
+      "ece": null
+    },
+    {
+      "model": "opencoder_1_5b",
+      "source": "new",
+      "auc_pse": 0.5266174502180424,
+      "auc_light": 0.5434039632755728,
+      "pass_at_1": 0.6707317073170732,
+      "ece": null
+    },
+    {
+      "model": "opencoder_8b",
+      "source": "new",
+      "auc_pse": 0.5387863230165568,
+      "auc_light": 0.5507598032671623,
+      "pass_at_1": 0.78125,
+      "ece": null
+    },
+    {
+      "model": "qwen2_5_coder_0_5b",
+      "source": "new",
+      "auc_pse": 0.5122465922028396,
+      "auc_light": 0.531806377407986,
+      "pass_at_1": 0.46684451219512196,
+      "ece": null
+    },
+    {
+      "model": "qwen2_5_coder_14b",
+      "source": "new",
+      "auc_pse": 0.42625556778742146,
+      "auc_light": 0.4431052838853512,
+      "pass_at_1": 0.8711890243902439,
+      "ece": null
+    },
+    {
+      "model": "qwen2_5_coder_32b",
+      "source": "new",
+      "auc_pse": 0.5371787360467457,
+      "auc_light": 0.5425489030008321,
+      "pass_at_1": 0.8833841463414634,
+      "ece": null
+    },
+    {
+      "model": "starcoder2_15b_chat",
+      "source": "new",
+      "auc_pse": 0.2431312870235091,
+      "auc_light": 0.24371753613369468,
+      "pass_at_1": 0.6364329268292683,
+      "ece": null
+    },
+    {
+      "model": "yi_coder_1_5b",
+      "source": "new",
+      "auc_pse": 0.5082280264248029,
+      "auc_light": 0.5305344321402985,
+      "pass_at_1": 0.5933689024390244,
+      "ece": null
+    },
+    {
+      "model": "yi_coder_9b",
+      "source": "new",
+      "auc_pse": 0.5305333311500479,
+      "auc_light": 0.5467650511634427,
+      "pass_at_1": 0.7153201219512195,
+      "ece": null
+    }
+  ],
+  "Q0_paper_rq3_reproduction": {
+    "n": 9,
+    "pearson_r": 0.9795191239668476,
+    "spearman_rho": 0.9500000000000001,
+    "kendall_tau": 0.8333333333333334,
+    "mae": 0.0286505233225943,
+    "rmse": 0.030619835075199435,
+    "r2": 0.499354321200419,
+    "paper_reported": {
+      "pearson_r": 0.717,
+      "spearman_rho": 0.723,
+      "kendall_tau": 0.67,
+      "mae": 0.04,
+      "rmse": 0.05,
+      "r2": 0.41
+    }
+  },
+  "Q1": {
+    "pearson_r": 0.992696884518779,
+    "pearson_p": 8.90299002925554e-21,
+    "spearman_rho": 0.9229249011857708,
+    "spearman_p": 3.6430670854664535e-10,
+    "abs_diff_mean": 0.018750601802375387,
+    "abs_diff_median": 0.016786513057530428,
+    "abs_diff_max": 0.046667363621109736
+  },
+  "Q2": {
+    "n": 8,
+    "ece_min": 0.2393594482378142,
+    "ece_max": 0.6086446731243498,
+    "pearson": {
+      "r": 0.23483312876773121,
+      "p": 0.5756078830529122
+    },
+    "spearman": {
+      "r": 0.1666666666666667,
+      "p": 0.6932388117283949
+    },
+    "kendall": {
+      "r": 0.14285714285714285,
+      "p": 0.7195436507936508
+    },
+    "ece_vs_auc_pse": {
+      "spearman_rho": 0.261904761904762,
+      "p": 0.5309228615658009
+    },
+    "ece_vs_auc_light": {
+      "spearman_rho": 0.3333333333333334,
+      "p": 0.41975308641975323
+    },
+    "reading": "校准假象假说的预测(ECE 越大分歧越大)未被证实;n=8 功效有限,结论是「数据不支持该解释」,不是「已排除弱关系」"
+  },
+  "Q3": {
+    "spearman_rho": -0.9229249011857708,
+    "p": 3.6430670854664535e-10,
+    "note": "朴素度量用 1 - AUC-E_light 近似;严格版需 per-distance pass 率方差"
+  }
+}

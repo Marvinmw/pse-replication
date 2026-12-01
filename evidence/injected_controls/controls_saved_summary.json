@@ -1,0 +1,43 @@
+{
+ "source": "first-stage equivalence audit (900 sampled variants + 90 injected controls), single-verdict rubric: DRIFT / NO_DRIFT",
+ "source_sha256": "b383dc5f5caa1ea94457159913923e3db818427ae51b5ffa9c1e047871657a89",
+ "n_controls": 90,
+ "saved_control_recall": {
+  "gpt-4.1-mini-2025-04-14": {
+   "overall": 1.0,
+   "n": 90,
+   "by_corruption": {
+    "drop_example": {
+     "caught": 30,
+     "n": 30
+    },
+    "negate_cond": {
+     "caught": 30,
+     "n": 30
+    },
+    "add_hint": {
+     "caught": 30,
+     "n": 30
+    }
+   }
+  },
+  "deepseek-chat": {
+   "overall": 1.0,
+   "n": 90,
+   "by_corruption": {
+    "drop_example": {
+     "caught": 30,
+     "n": 30
+    },
+    "negate_cond": {
+     "caught": 30,
+     "n": 30
+    },
+    "add_hint": {
+     "caught": 30,
+     "n": 30
+    }
+   }
+  }
+ }
+}

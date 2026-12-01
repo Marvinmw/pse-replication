@@ -1,0 +1,9 @@
+# Versions used to verify every value checked by compare_with_paper.py (Python 3.11.0).
+# The style-recovery checks depend on scikit-learn: with scikit-learn 1.9.1 six of their
+# values differ in the second or third decimal (see README).
+numpy==2.4.3
+scipy==1.17.1
+matplotlib==3.11.2
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
